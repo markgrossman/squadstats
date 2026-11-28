@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T13:50:39.029Z",
-  "checkedAt": "2026-11-28T13:50:39.029Z",
+  "updatedAt": "2026-11-28T14:11:16.446Z",
+  "checkedAt": "2026-11-28T14:11:16.446Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -89,7 +89,8 @@
           "minutesPlayed": 726,
           "score": 23889
         }
-      }
+      },
+      "error": "500 failed to fetch the requested stats (0)"
     },
     {
       "name": "Chopstix_02",
@@ -356,7 +357,8 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "500 failed to fetch the requested stats (502)"
     },
     {
       "name": "CoolStoryDawg",
