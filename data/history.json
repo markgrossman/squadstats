@@ -8631,6 +8631,34 @@
      "deaths": 3650
     }
    }
+  },
+  {
+   "t": "2026-11-29T02:40:27.101Z",
+   "matches": 7648,
+   "wins": 507,
+   "kills": 9725,
+   "deaths": 7141,
+   "minutesPlayed": 44283,
+   "modes": {
+    "solo": {
+     "matches": 1296,
+     "wins": 23,
+     "kills": 1761,
+     "deaths": 1273
+    },
+    "duo": {
+     "matches": 1857,
+     "wins": 92,
+     "kills": 2483,
+     "deaths": 1765
+    },
+    "squad": {
+     "matches": 3965,
+     "wins": 315,
+     "kills": 4512,
+     "deaths": 3650
+    }
+   }
   }
  ]
 }
