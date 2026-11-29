@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T03:10:19.733Z",
-  "checkedAt": "2026-11-29T03:10:19.733Z",
+  "updatedAt": "2026-11-29T03:30:22.330Z",
+  "checkedAt": "2026-11-29T03:30:22.330Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -361,17 +361,17 @@
     {
       "name": "CoolStoryDawg",
       "accountType": "psn",
-      "level": 49,
+      "level": 51,
       "lifetime": {
         "overall": {
           "wins": 508,
-          "kills": 9735,
-          "deaths": 7143,
-          "matches": 7651,
-          "kd": 1.363,
-          "winRate": 6.64,
-          "minutesPlayed": 44316,
-          "score": 1146588
+          "kills": 9744,
+          "deaths": 7145,
+          "matches": 7653,
+          "kd": 1.364,
+          "winRate": 6.638,
+          "minutesPlayed": 44333,
+          "score": 1147161
         },
         "solo": {
           "wins": 23,
@@ -385,13 +385,13 @@
         },
         "duo": {
           "wins": 93,
-          "kills": 2493,
-          "deaths": 1767,
-          "matches": 1860,
-          "kd": 1.411,
-          "winRate": 5,
-          "minutesPlayed": 12033,
-          "score": 306748
+          "kills": 2502,
+          "deaths": 1769,
+          "matches": 1862,
+          "kd": 1.414,
+          "winRate": 4.995,
+          "minutesPlayed": 12050,
+          "score": 307321
         },
         "squad": {
           "wins": 315,
@@ -407,13 +407,13 @@
       "season": {
         "overall": {
           "wins": 13,
-          "kills": 127,
-          "deaths": 55,
-          "matches": 68,
-          "kd": 2.309,
-          "winRate": 19.118,
-          "minutesPlayed": 796,
-          "score": 24655
+          "kills": 136,
+          "deaths": 57,
+          "matches": 70,
+          "kd": 2.386,
+          "winRate": 18.571,
+          "minutesPlayed": 813,
+          "score": 25228
         },
         "solo": {
           "wins": 0,
@@ -427,13 +427,13 @@
         },
         "duo": {
           "wins": 4,
-          "kills": 62,
-          "deaths": 28,
-          "matches": 32,
-          "kd": 2.214,
-          "winRate": 12.5,
-          "minutesPlayed": 359,
-          "score": 10895
+          "kills": 71,
+          "deaths": 30,
+          "matches": 34,
+          "kd": 2.367,
+          "winRate": 11.765,
+          "minutesPlayed": 376,
+          "score": 11468
         },
         "squad": {
           "wins": 9,
