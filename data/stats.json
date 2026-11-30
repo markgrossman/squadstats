@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T06:50:22.167Z",
-  "checkedAt": "2026-11-30T22:20:22.207Z",
+  "updatedAt": "2026-11-30T23:00:19.853Z",
+  "checkedAt": "2026-11-30T23:00:19.853Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -187,13 +187,13 @@
       "lifetime": {
         "overall": {
           "wins": 1615,
-          "kills": 30345,
-          "deaths": 13891,
-          "matches": 15506,
+          "kills": 30348,
+          "deaths": 13892,
+          "matches": 15507,
           "kd": 2.185,
           "winRate": 10.415,
-          "minutesPlayed": 136525,
-          "score": 3537586
+          "minutesPlayed": 136539,
+          "score": 3537975
         },
         "solo": {
           "wins": 37,
@@ -217,25 +217,25 @@
         },
         "squad": {
           "wins": 1075,
-          "kills": 18025,
-          "deaths": 7243,
-          "matches": 8318,
+          "kills": 18028,
+          "deaths": 7244,
+          "matches": 8319,
           "kd": 2.489,
-          "winRate": 12.924,
-          "minutesPlayed": 79632,
-          "score": 2061444
+          "winRate": 12.922,
+          "minutesPlayed": 79646,
+          "score": 2061833
         }
       },
       "season": {
         "overall": {
           "wins": 45,
-          "kills": 584,
-          "deaths": 183,
-          "matches": 228,
-          "kd": 3.191,
-          "winRate": 19.737,
-          "minutesPlayed": 2615,
-          "score": 83909
+          "kills": 587,
+          "deaths": 184,
+          "matches": 229,
+          "kd": 3.19,
+          "winRate": 19.651,
+          "minutesPlayed": 2629,
+          "score": 84298
         },
         "solo": {
           "wins": 1,
@@ -259,13 +259,13 @@
         },
         "squad": {
           "wins": 35,
-          "kills": 385,
-          "deaths": 96,
-          "matches": 131,
-          "kd": 4.01,
-          "winRate": 26.718,
-          "minutesPlayed": 1614,
-          "score": 53317
+          "kills": 388,
+          "deaths": 97,
+          "matches": 132,
+          "kd": 4,
+          "winRate": 26.515,
+          "minutesPlayed": 1628,
+          "score": 53706
         }
       }
     },
