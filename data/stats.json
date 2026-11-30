@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T06:30:21.947Z",
-  "checkedAt": "2026-11-30T06:30:21.947Z",
+  "updatedAt": "2026-11-30T06:50:22.167Z",
+  "checkedAt": "2026-11-30T06:50:22.167Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -188,12 +188,12 @@
         "overall": {
           "wins": 1615,
           "kills": 30345,
-          "deaths": 13890,
-          "matches": 15505,
+          "deaths": 13891,
+          "matches": 15506,
           "kd": 2.185,
-          "winRate": 10.416,
-          "minutesPlayed": 136514,
-          "score": 3537295
+          "winRate": 10.415,
+          "minutesPlayed": 136525,
+          "score": 3537586
         },
         "solo": {
           "wins": 37,
@@ -218,24 +218,24 @@
         "squad": {
           "wins": 1075,
           "kills": 18025,
-          "deaths": 7242,
-          "matches": 8317,
+          "deaths": 7243,
+          "matches": 8318,
           "kd": 2.489,
-          "winRate": 12.925,
-          "minutesPlayed": 79621,
-          "score": 2061153
+          "winRate": 12.924,
+          "minutesPlayed": 79632,
+          "score": 2061444
         }
       },
       "season": {
         "overall": {
           "wins": 45,
           "kills": 584,
-          "deaths": 182,
-          "matches": 227,
-          "kd": 3.209,
-          "winRate": 19.824,
-          "minutesPlayed": 2604,
-          "score": 83618
+          "deaths": 183,
+          "matches": 228,
+          "kd": 3.191,
+          "winRate": 19.737,
+          "minutesPlayed": 2615,
+          "score": 83909
         },
         "solo": {
           "wins": 1,
@@ -260,12 +260,12 @@
         "squad": {
           "wins": 35,
           "kills": 385,
-          "deaths": 95,
-          "matches": 130,
-          "kd": 4.053,
-          "winRate": 26.923,
-          "minutesPlayed": 1603,
-          "score": 53026
+          "deaths": 96,
+          "matches": 131,
+          "kd": 4.01,
+          "winRate": 26.718,
+          "minutesPlayed": 1614,
+          "score": 53317
         }
       }
     },
