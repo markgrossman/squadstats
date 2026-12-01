@@ -8375,6 +8375,34 @@
      "deaths": 7737
     }
    }
+  },
+  {
+   "t": "2026-12-01T05:30:14.921Z",
+   "matches": 16339,
+   "wins": 1571,
+   "kills": 33217,
+   "deaths": 14768,
+   "minutesPlayed": 167904,
+   "modes": {
+    "solo": {
+     "matches": 917,
+     "wins": 17,
+     "kills": 955,
+     "deaths": 900
+    },
+    "duo": {
+     "matches": 4463,
+     "wins": 223,
+     "kills": 6191,
+     "deaths": 4240
+    },
+    "squad": {
+     "matches": 8905,
+     "wins": 1167,
+     "kills": 17572,
+     "deaths": 7738
+    }
+   }
   }
  ],
  "SirChawlz": [
