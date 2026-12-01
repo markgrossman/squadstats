@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T02:50:19.721Z",
-  "checkedAt": "2026-12-01T03:50:24.915Z",
+  "updatedAt": "2026-12-01T04:10:39.492Z",
+  "checkedAt": "2026-12-01T04:10:39.492Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -356,7 +356,8 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "500 failed to fetch account info (0)"
     },
     {
       "name": "CoolStoryDawg",
