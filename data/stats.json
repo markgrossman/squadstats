@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T00:20:20.467Z",
-  "checkedAt": "2026-12-01T00:20:20.467Z",
+  "updatedAt": "2026-12-01T00:40:19.796Z",
+  "checkedAt": "2026-12-01T00:40:19.796Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -188,12 +188,12 @@
         "overall": {
           "wins": 1616,
           "kills": 30354,
-          "deaths": 13896,
-          "matches": 15512,
+          "deaths": 13897,
+          "matches": 15513,
           "kd": 2.184,
-          "winRate": 10.418,
-          "minutesPlayed": 136598,
-          "score": 3539637
+          "winRate": 10.417,
+          "minutesPlayed": 136613,
+          "score": 3540012
         },
         "solo": {
           "wins": 37,
@@ -218,24 +218,24 @@
         "squad": {
           "wins": 1076,
           "kills": 18034,
-          "deaths": 7248,
-          "matches": 8324,
+          "deaths": 7249,
+          "matches": 8325,
           "kd": 2.488,
-          "winRate": 12.926,
-          "minutesPlayed": 79705,
-          "score": 2063495
+          "winRate": 12.925,
+          "minutesPlayed": 79720,
+          "score": 2063870
         }
       },
       "season": {
         "overall": {
           "wins": 46,
           "kills": 593,
-          "deaths": 188,
-          "matches": 234,
-          "kd": 3.154,
-          "winRate": 19.658,
-          "minutesPlayed": 2688,
-          "score": 85960
+          "deaths": 189,
+          "matches": 235,
+          "kd": 3.138,
+          "winRate": 19.574,
+          "minutesPlayed": 2703,
+          "score": 86335
         },
         "solo": {
           "wins": 1,
@@ -260,12 +260,12 @@
         "squad": {
           "wins": 36,
           "kills": 394,
-          "deaths": 101,
-          "matches": 137,
-          "kd": 3.901,
-          "winRate": 26.277,
-          "minutesPlayed": 1687,
-          "score": 55368
+          "deaths": 102,
+          "matches": 138,
+          "kd": 3.863,
+          "winRate": 26.087,
+          "minutesPlayed": 1702,
+          "score": 55743
         }
       }
     },
