@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T02:20:20.958Z",
-  "checkedAt": "2026-12-02T02:20:20.958Z",
+  "updatedAt": "2026-12-02T02:40:23.270Z",
+  "checkedAt": "2026-12-02T02:40:23.270Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -188,12 +188,12 @@
         "overall": {
           "wins": 1622,
           "kills": 30409,
-          "deaths": 13905,
-          "matches": 15527,
+          "deaths": 13906,
+          "matches": 15528,
           "kd": 2.187,
           "winRate": 10.446,
-          "minutesPlayed": 136786,
-          "score": 3546469
+          "minutesPlayed": 136800,
+          "score": 3546846
         },
         "solo": {
           "wins": 37,
@@ -218,24 +218,24 @@
         "squad": {
           "wins": 1082,
           "kills": 18089,
-          "deaths": 7257,
-          "matches": 8339,
-          "kd": 2.493,
-          "winRate": 12.975,
-          "minutesPlayed": 79893,
-          "score": 2070327
+          "deaths": 7258,
+          "matches": 8340,
+          "kd": 2.492,
+          "winRate": 12.974,
+          "minutesPlayed": 79907,
+          "score": 2070704
         }
       },
       "season": {
         "overall": {
           "wins": 52,
           "kills": 648,
-          "deaths": 197,
-          "matches": 249,
-          "kd": 3.289,
-          "winRate": 20.884,
-          "minutesPlayed": 2876,
-          "score": 92792
+          "deaths": 198,
+          "matches": 250,
+          "kd": 3.273,
+          "winRate": 20.8,
+          "minutesPlayed": 2890,
+          "score": 93169
         },
         "solo": {
           "wins": 1,
@@ -260,12 +260,12 @@
         "squad": {
           "wins": 42,
           "kills": 449,
-          "deaths": 110,
-          "matches": 152,
-          "kd": 4.082,
-          "winRate": 27.632,
-          "minutesPlayed": 1875,
-          "score": 62200
+          "deaths": 111,
+          "matches": 153,
+          "kd": 4.045,
+          "winRate": 27.451,
+          "minutesPlayed": 1889,
+          "score": 62577
         }
       }
     },
