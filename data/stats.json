@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T12:20:32.719Z",
-  "checkedAt": "2026-12-02T22:10:23.450Z",
+  "updatedAt": "2026-12-02T22:20:23.312Z",
+  "checkedAt": "2026-12-02T22:20:23.312Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -183,17 +183,17 @@
     {
       "name": "Kaiser2007",
       "accountType": "epic",
-      "level": 143,
+      "level": 146,
       "lifetime": {
         "overall": {
-          "wins": 1622,
-          "kills": 30409,
+          "wins": 1623,
+          "kills": 30413,
           "deaths": 13906,
-          "matches": 15528,
+          "matches": 15529,
           "kd": 2.187,
-          "winRate": 10.446,
-          "minutesPlayed": 136800,
-          "score": 3546846
+          "winRate": 10.451,
+          "minutesPlayed": 136804,
+          "score": 3547288
         },
         "solo": {
           "wins": 37,
@@ -228,14 +228,14 @@
       },
       "season": {
         "overall": {
-          "wins": 52,
-          "kills": 648,
+          "wins": 53,
+          "kills": 652,
           "deaths": 198,
-          "matches": 250,
-          "kd": 3.273,
-          "winRate": 20.8,
-          "minutesPlayed": 2890,
-          "score": 93169
+          "matches": 251,
+          "kd": 3.293,
+          "winRate": 21.116,
+          "minutesPlayed": 2894,
+          "score": 93611
         },
         "solo": {
           "wins": 1,
