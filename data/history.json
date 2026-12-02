@@ -5705,6 +5705,34 @@
      "deaths": 7252
     }
    }
+  },
+  {
+   "t": "2026-12-02T01:00:18.404Z",
+   "matches": 15523,
+   "wins": 1622,
+   "kills": 30396,
+   "deaths": 13901,
+   "minutesPlayed": 136742,
+   "modes": {
+    "solo": {
+     "matches": 1293,
+     "wins": 37,
+     "kills": 1748,
+     "deaths": 1256
+    },
+    "duo": {
+     "matches": 4402,
+     "wins": 233,
+     "kills": 6541,
+     "deaths": 4169
+    },
+    "squad": {
+     "matches": 8335,
+     "wins": 1082,
+     "kills": 18076,
+     "deaths": 7253
+    }
+   }
   }
  ],
  "Chopstix_02": [

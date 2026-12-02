@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T00:40:21.895Z",
-  "checkedAt": "2026-12-02T00:40:21.895Z",
+  "updatedAt": "2026-12-02T01:00:22.264Z",
+  "checkedAt": "2026-12-02T01:00:22.264Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -187,13 +187,13 @@
       "lifetime": {
         "overall": {
           "wins": 1622,
-          "kills": 30391,
-          "deaths": 13900,
-          "matches": 15522,
-          "kd": 2.186,
-          "winRate": 10.45,
-          "minutesPlayed": 136729,
-          "score": 3544867
+          "kills": 30396,
+          "deaths": 13901,
+          "matches": 15523,
+          "kd": 2.187,
+          "winRate": 10.449,
+          "minutesPlayed": 136742,
+          "score": 3545266
         },
         "solo": {
           "wins": 37,
@@ -217,25 +217,25 @@
         },
         "squad": {
           "wins": 1082,
-          "kills": 18071,
-          "deaths": 7252,
-          "matches": 8334,
+          "kills": 18076,
+          "deaths": 7253,
+          "matches": 8335,
           "kd": 2.492,
-          "winRate": 12.983,
-          "minutesPlayed": 79836,
-          "score": 2068725
+          "winRate": 12.981,
+          "minutesPlayed": 79849,
+          "score": 2069124
         }
       },
       "season": {
         "overall": {
           "wins": 52,
-          "kills": 630,
-          "deaths": 192,
-          "matches": 244,
-          "kd": 3.281,
-          "winRate": 21.311,
-          "minutesPlayed": 2819,
-          "score": 91190
+          "kills": 635,
+          "deaths": 193,
+          "matches": 245,
+          "kd": 3.29,
+          "winRate": 21.224,
+          "minutesPlayed": 2832,
+          "score": 91589
         },
         "solo": {
           "wins": 1,
@@ -259,13 +259,13 @@
         },
         "squad": {
           "wins": 42,
-          "kills": 431,
-          "deaths": 105,
-          "matches": 147,
-          "kd": 4.105,
-          "winRate": 28.571,
-          "minutesPlayed": 1818,
-          "score": 60598
+          "kills": 436,
+          "deaths": 106,
+          "matches": 148,
+          "kd": 4.113,
+          "winRate": 28.378,
+          "minutesPlayed": 1831,
+          "score": 60997
         }
       }
     },
