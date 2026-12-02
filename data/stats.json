@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T06:10:27.301Z",
-  "checkedAt": "2026-12-02T11:30:25.783Z",
+  "updatedAt": "2026-12-02T12:10:19.846Z",
+  "checkedAt": "2026-12-02T12:10:19.846Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -89,7 +89,8 @@
           "minutesPlayed": 726,
           "score": 23889
         }
-      }
+      },
+      "error": "500 failed to fetch account info (503)"
     },
     {
       "name": "Chopstix_02",
@@ -267,7 +268,8 @@
           "minutesPlayed": 1889,
           "score": 62577
         }
-      }
+      },
+      "error": "403 the requested account's stats are not public"
     },
     {
       "name": "SirChawlz",
