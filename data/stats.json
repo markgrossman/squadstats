@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T00:20:21.451Z",
-  "checkedAt": "2026-12-03T00:20:21.451Z",
+  "updatedAt": "2026-12-03T00:21:39.159Z",
+  "checkedAt": "2026-12-03T00:21:39.159Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -188,12 +188,12 @@
         "overall": {
           "wins": 1625,
           "kills": 30429,
-          "deaths": 13910,
-          "matches": 15535,
-          "kd": 2.188,
+          "deaths": 13911,
+          "matches": 15536,
+          "kd": 2.187,
           "winRate": 10.46,
-          "minutesPlayed": 136888,
-          "score": 3549745
+          "minutesPlayed": 136899,
+          "score": 3549968
         },
         "solo": {
           "wins": 37,
@@ -208,12 +208,12 @@
         "duo": {
           "wins": 235,
           "kills": 6557,
-          "deaths": 4173,
-          "matches": 4408,
+          "deaths": 4174,
+          "matches": 4409,
           "kd": 1.571,
-          "winRate": 5.331,
-          "minutesPlayed": 37193,
-          "score": 903461
+          "winRate": 5.33,
+          "minutesPlayed": 37204,
+          "score": 903684
         },
         "squad": {
           "wins": 1082,
