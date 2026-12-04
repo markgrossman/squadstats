@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T00:50:22.765Z",
-  "checkedAt": "2026-12-04T00:50:22.765Z",
+  "updatedAt": "2026-12-04T01:00:26.315Z",
+  "checkedAt": "2026-12-04T01:00:26.315Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -188,12 +188,12 @@
         "overall": {
           "wins": 1630,
           "kills": 30471,
-          "deaths": 13921,
-          "matches": 15551,
+          "deaths": 13922,
+          "matches": 15552,
           "kd": 2.189,
-          "winRate": 10.482,
-          "minutesPlayed": 137087,
-          "score": 3556498
+          "winRate": 10.481,
+          "minutesPlayed": 137100,
+          "score": 3556743
         },
         "solo": {
           "wins": 37,
@@ -218,24 +218,24 @@
         "squad": {
           "wins": 1087,
           "kills": 18131,
-          "deaths": 7268,
-          "matches": 8355,
-          "kd": 2.495,
-          "winRate": 13.01,
-          "minutesPlayed": 80095,
-          "score": 2077234
+          "deaths": 7269,
+          "matches": 8356,
+          "kd": 2.494,
+          "winRate": 13.009,
+          "minutesPlayed": 80108,
+          "score": 2077479
         }
       },
       "season": {
         "overall": {
           "wins": 60,
           "kills": 710,
-          "deaths": 213,
-          "matches": 273,
-          "kd": 3.333,
-          "winRate": 21.978,
-          "minutesPlayed": 3177,
-          "score": 102821
+          "deaths": 214,
+          "matches": 274,
+          "kd": 3.318,
+          "winRate": 21.898,
+          "minutesPlayed": 3190,
+          "score": 103066
         },
         "solo": {
           "wins": 1,
@@ -260,12 +260,12 @@
         "squad": {
           "wins": 47,
           "kills": 491,
-          "deaths": 121,
-          "matches": 168,
-          "kd": 4.058,
-          "winRate": 27.976,
-          "minutesPlayed": 2077,
-          "score": 69107
+          "deaths": 122,
+          "matches": 169,
+          "kd": 4.025,
+          "winRate": 27.811,
+          "minutesPlayed": 2090,
+          "score": 69352
         }
       }
     },
