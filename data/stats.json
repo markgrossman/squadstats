@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T00:40:28.472Z",
-  "checkedAt": "2026-12-04T00:40:28.472Z",
+  "updatedAt": "2026-12-04T00:50:22.765Z",
+  "checkedAt": "2026-12-04T00:50:22.765Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -188,12 +188,12 @@
         "overall": {
           "wins": 1630,
           "kills": 30471,
-          "deaths": 13920,
-          "matches": 15550,
+          "deaths": 13921,
+          "matches": 15551,
           "kd": 2.189,
           "winRate": 10.482,
-          "minutesPlayed": 137078,
-          "score": 3556330
+          "minutesPlayed": 137087,
+          "score": 3556498
         },
         "solo": {
           "wins": 37,
@@ -218,24 +218,24 @@
         "squad": {
           "wins": 1087,
           "kills": 18131,
-          "deaths": 7267,
-          "matches": 8354,
+          "deaths": 7268,
+          "matches": 8355,
           "kd": 2.495,
-          "winRate": 13.012,
-          "minutesPlayed": 80086,
-          "score": 2077066
+          "winRate": 13.01,
+          "minutesPlayed": 80095,
+          "score": 2077234
         }
       },
       "season": {
         "overall": {
           "wins": 60,
           "kills": 710,
-          "deaths": 212,
-          "matches": 272,
-          "kd": 3.349,
-          "winRate": 22.059,
-          "minutesPlayed": 3168,
-          "score": 102653
+          "deaths": 213,
+          "matches": 273,
+          "kd": 3.333,
+          "winRate": 21.978,
+          "minutesPlayed": 3177,
+          "score": 102821
         },
         "solo": {
           "wins": 1,
@@ -260,12 +260,12 @@
         "squad": {
           "wins": 47,
           "kills": 491,
-          "deaths": 120,
-          "matches": 167,
-          "kd": 4.092,
-          "winRate": 28.144,
-          "minutesPlayed": 2068,
-          "score": 68939
+          "deaths": 121,
+          "matches": 168,
+          "kd": 4.058,
+          "winRate": 27.976,
+          "minutesPlayed": 2077,
+          "score": 69107
         }
       }
     },
