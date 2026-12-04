@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T01:00:26.315Z",
-  "checkedAt": "2026-12-04T01:00:26.315Z",
+  "updatedAt": "2026-12-04T01:23:44.281Z",
+  "checkedAt": "2026-12-04T01:23:44.281Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -188,12 +188,12 @@
         "overall": {
           "wins": 1630,
           "kills": 30471,
-          "deaths": 13922,
-          "matches": 15552,
+          "deaths": 13923,
+          "matches": 15553,
           "kd": 2.189,
-          "winRate": 10.481,
-          "minutesPlayed": 137100,
-          "score": 3556743
+          "winRate": 10.48,
+          "minutesPlayed": 137109,
+          "score": 3556960
         },
         "solo": {
           "wins": 37,
@@ -218,24 +218,24 @@
         "squad": {
           "wins": 1087,
           "kills": 18131,
-          "deaths": 7269,
-          "matches": 8356,
+          "deaths": 7270,
+          "matches": 8357,
           "kd": 2.494,
-          "winRate": 13.009,
-          "minutesPlayed": 80108,
-          "score": 2077479
+          "winRate": 13.007,
+          "minutesPlayed": 80117,
+          "score": 2077696
         }
       },
       "season": {
         "overall": {
           "wins": 60,
           "kills": 710,
-          "deaths": 214,
-          "matches": 274,
-          "kd": 3.318,
-          "winRate": 21.898,
-          "minutesPlayed": 3190,
-          "score": 103066
+          "deaths": 215,
+          "matches": 275,
+          "kd": 3.302,
+          "winRate": 21.818,
+          "minutesPlayed": 3199,
+          "score": 103283
         },
         "solo": {
           "wins": 1,
@@ -260,12 +260,12 @@
         "squad": {
           "wins": 47,
           "kills": 491,
-          "deaths": 122,
-          "matches": 169,
-          "kd": 4.025,
-          "winRate": 27.811,
-          "minutesPlayed": 2090,
-          "score": 69352
+          "deaths": 123,
+          "matches": 170,
+          "kd": 3.992,
+          "winRate": 27.647,
+          "minutesPlayed": 2099,
+          "score": 69569
         }
       }
     },
