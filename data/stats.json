@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T19:50:16.144Z",
-  "checkedAt": "2026-12-05T19:50:16.144Z",
+  "updatedAt": "2026-12-05T20:00:20.965Z",
+  "checkedAt": "2026-12-05T20:00:20.965Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -267,8 +267,7 @@
           "minutesPlayed": 2271,
           "score": 74879
         }
-      },
-      "error": "500 failed to fetch account info (503)"
+      }
     },
     {
       "name": "SirChawlz",
@@ -357,13 +356,96 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      },
-      "error": "500 failed to fetch account info (503)"
+      }
     },
     {
-      "name": "cool_story_dawg",
+      "name": "CoolStoryDawg",
       "accountType": "psn",
-      "error": "500 failed to fetch account info (503)"
+      "level": 60,
+      "lifetime": {
+        "overall": {
+          "wins": 511,
+          "kills": 9769,
+          "deaths": 7155,
+          "matches": 7666,
+          "kd": 1.365,
+          "winRate": 6.666,
+          "minutesPlayed": 44483,
+          "score": 1151889
+        },
+        "solo": {
+          "wins": 23,
+          "kills": 1761,
+          "deaths": 1273,
+          "matches": 1296,
+          "kd": 1.383,
+          "winRate": 1.775,
+          "minutesPlayed": 6590,
+          "score": 162477
+        },
+        "duo": {
+          "wins": 95,
+          "kills": 2510,
+          "deaths": 1775,
+          "matches": 1870,
+          "kd": 1.414,
+          "winRate": 5.08,
+          "minutesPlayed": 12144,
+          "score": 309995
+        },
+        "squad": {
+          "wins": 316,
+          "kills": 4529,
+          "deaths": 3654,
+          "matches": 3970,
+          "kd": 1.239,
+          "winRate": 7.96,
+          "minutesPlayed": 21453,
+          "score": 556716
+        }
+      },
+      "season": {
+        "overall": {
+          "wins": 16,
+          "kills": 161,
+          "deaths": 67,
+          "matches": 83,
+          "kd": 2.403,
+          "winRate": 19.277,
+          "minutesPlayed": 963,
+          "score": 29956
+        },
+        "solo": {
+          "wins": 0,
+          "kills": 5,
+          "deaths": 3,
+          "matches": 3,
+          "kd": 1.667,
+          "winRate": 0,
+          "minutesPlayed": 37,
+          "score": 1119
+        },
+        "duo": {
+          "wins": 6,
+          "kills": 79,
+          "deaths": 36,
+          "matches": 42,
+          "kd": 2.194,
+          "winRate": 14.286,
+          "minutesPlayed": 470,
+          "score": 14142
+        },
+        "squad": {
+          "wins": 10,
+          "kills": 77,
+          "deaths": 28,
+          "matches": 38,
+          "kd": 2.75,
+          "winRate": 26.316,
+          "minutesPlayed": 456,
+          "score": 14695
+        }
+      }
     }
   ]
 }
