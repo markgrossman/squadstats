@@ -7357,6 +7357,34 @@
      "deaths": 7276
     }
    }
+  },
+  {
+   "t": "2026-12-05T01:30:16.078Z",
+   "matches": 15561,
+   "wins": 1631,
+   "kills": 30490,
+   "deaths": 13930,
+   "minutesPlayed": 137208,
+   "modes": {
+    "solo": {
+     "matches": 1293,
+     "wins": 37,
+     "kills": 1748,
+     "deaths": 1256
+    },
+    "duo": {
+     "matches": 4409,
+     "wins": 235,
+     "kills": 6557,
+     "deaths": 4174
+    },
+    "squad": {
+     "matches": 8365,
+     "wins": 1088,
+     "kills": 18150,
+     "deaths": 7277
+    }
+   }
   }
  ],
  "Chopstix_02": [
@@ -10809,6 +10837,34 @@
      "wins": 1168,
      "kills": 17601,
      "deaths": 7745
+    }
+   }
+  },
+  {
+   "t": "2026-12-05T01:30:13.998Z",
+   "matches": 16358,
+   "wins": 1576,
+   "kills": 33301,
+   "deaths": 14782,
+   "minutesPlayed": 168147,
+   "modes": {
+    "solo": {
+     "matches": 917,
+     "wins": 17,
+     "kills": 955,
+     "deaths": 900
+    },
+    "duo": {
+     "matches": 4473,
+     "wins": 227,
+     "kills": 6243,
+     "deaths": 4246
+    },
+    "squad": {
+     "matches": 8914,
+     "wins": 1168,
+     "kills": 17604,
+     "deaths": 7746
     }
    }
   }
