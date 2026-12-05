@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T19:40:11.917Z",
-  "checkedAt": "2026-12-05T19:40:11.917Z",
+  "updatedAt": "2026-12-05T19:50:16.144Z",
+  "checkedAt": "2026-12-05T19:50:16.144Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -89,13 +89,96 @@
           "minutesPlayed": 819,
           "score": 27148
         }
-      },
-      "error": "500 failed to fetch account info (503)"
+      }
     },
     {
-      "name": "chop_stix02",
+      "name": "Chopstix_02",
       "accountType": "psn",
-      "error": "500 failed to fetch account info (503)"
+      "level": 134,
+      "lifetime": {
+        "overall": {
+          "wins": 1577,
+          "kills": 33318,
+          "deaths": 14785,
+          "matches": 16362,
+          "kd": 2.254,
+          "winRate": 9.638,
+          "minutesPlayed": 168194,
+          "score": 3915920
+        },
+        "solo": {
+          "wins": 17,
+          "kills": 955,
+          "deaths": 900,
+          "matches": 917,
+          "kd": 1.061,
+          "winRate": 1.854,
+          "minutesPlayed": 5109,
+          "score": 134206
+        },
+        "duo": {
+          "wins": 227,
+          "kills": 6243,
+          "deaths": 4246,
+          "matches": 4473,
+          "kd": 1.47,
+          "winRate": 5.075,
+          "minutesPlayed": 40909,
+          "score": 982593
+        },
+        "squad": {
+          "wins": 1169,
+          "kills": 17621,
+          "deaths": 7749,
+          "matches": 8918,
+          "kd": 2.274,
+          "winRate": 13.108,
+          "minutesPlayed": 87306,
+          "score": 2254854
+        }
+      },
+      "season": {
+        "overall": {
+          "wins": 38,
+          "kills": 641,
+          "deaths": 161,
+          "matches": 199,
+          "kd": 3.981,
+          "winRate": 19.095,
+          "minutesPlayed": 2249,
+          "score": 73853
+        },
+        "solo": {
+          "wins": 1,
+          "kills": 50,
+          "deaths": 24,
+          "matches": 25,
+          "kd": 2.083,
+          "winRate": 4,
+          "minutesPlayed": 229,
+          "score": 6973
+        },
+        "duo": {
+          "wins": 13,
+          "kills": 246,
+          "deaths": 59,
+          "matches": 72,
+          "kd": 4.169,
+          "winRate": 18.056,
+          "minutesPlayed": 830,
+          "score": 27632
+        },
+        "squad": {
+          "wins": 24,
+          "kills": 345,
+          "deaths": 78,
+          "matches": 102,
+          "kd": 4.423,
+          "winRate": 23.529,
+          "minutesPlayed": 1190,
+          "score": 39248
+        }
+      }
     },
     {
       "name": "Kaiser2007",
@@ -275,7 +358,7 @@
           "score": 0
         }
       },
-      "error": "429 the maximum allowed requests are 3 per 1s. try again in 1 second(s)."
+      "error": "500 failed to fetch account info (503)"
     },
     {
       "name": "cool_story_dawg",
