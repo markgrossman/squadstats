@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T02:20:19.878Z",
-  "checkedAt": "2026-12-05T16:20:21.707Z",
+  "updatedAt": "2026-12-05T16:31:53.722Z",
+  "checkedAt": "2026-12-05T16:31:53.722Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -89,96 +89,13 @@
           "minutesPlayed": 809,
           "score": 26842
         }
-      }
+      },
+      "error": "500 failed to fetch the requested stats (0)"
     },
     {
-      "name": "Chopstix_02",
+      "name": "chop_stix02",
       "accountType": "psn",
-      "level": 131,
-      "lifetime": {
-        "overall": {
-          "wins": 1576,
-          "kills": 33301,
-          "deaths": 14782,
-          "matches": 16358,
-          "kd": 2.253,
-          "winRate": 9.634,
-          "minutesPlayed": 168147,
-          "score": 3914404
-        },
-        "solo": {
-          "wins": 17,
-          "kills": 955,
-          "deaths": 900,
-          "matches": 917,
-          "kd": 1.061,
-          "winRate": 1.854,
-          "minutesPlayed": 5109,
-          "score": 134206
-        },
-        "duo": {
-          "wins": 227,
-          "kills": 6243,
-          "deaths": 4246,
-          "matches": 4473,
-          "kd": 1.47,
-          "winRate": 5.075,
-          "minutesPlayed": 40909,
-          "score": 982593
-        },
-        "squad": {
-          "wins": 1168,
-          "kills": 17604,
-          "deaths": 7746,
-          "matches": 8914,
-          "kd": 2.273,
-          "winRate": 13.103,
-          "minutesPlayed": 87259,
-          "score": 2253338
-        }
-      },
-      "season": {
-        "overall": {
-          "wins": 37,
-          "kills": 624,
-          "deaths": 158,
-          "matches": 195,
-          "kd": 3.949,
-          "winRate": 18.974,
-          "minutesPlayed": 2202,
-          "score": 72337
-        },
-        "solo": {
-          "wins": 1,
-          "kills": 50,
-          "deaths": 24,
-          "matches": 25,
-          "kd": 2.083,
-          "winRate": 4,
-          "minutesPlayed": 229,
-          "score": 6973
-        },
-        "duo": {
-          "wins": 13,
-          "kills": 246,
-          "deaths": 59,
-          "matches": 72,
-          "kd": 4.169,
-          "winRate": 18.056,
-          "minutesPlayed": 830,
-          "score": 27632
-        },
-        "squad": {
-          "wins": 23,
-          "kills": 328,
-          "deaths": 75,
-          "matches": 98,
-          "kd": 4.373,
-          "winRate": 23.469,
-          "minutesPlayed": 1143,
-          "score": 37732
-        }
-      }
+      "error": "500 failed to fetch the requested stats (0)"
     },
     {
       "name": "Kaiser2007",
@@ -267,7 +184,8 @@
           "minutesPlayed": 2227,
           "score": 73683
         }
-      }
+      },
+      "error": "500 failed to fetch the requested stats (0)"
     },
     {
       "name": "SirChawlz",
@@ -356,96 +274,13 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "500 failed to fetch the requested stats (0)"
     },
     {
-      "name": "CoolStoryDawg",
+      "name": "cool_story_dawg",
       "accountType": "psn",
-      "level": 60,
-      "lifetime": {
-        "overall": {
-          "wins": 511,
-          "kills": 9769,
-          "deaths": 7155,
-          "matches": 7666,
-          "kd": 1.365,
-          "winRate": 6.666,
-          "minutesPlayed": 44483,
-          "score": 1151889
-        },
-        "solo": {
-          "wins": 23,
-          "kills": 1761,
-          "deaths": 1273,
-          "matches": 1296,
-          "kd": 1.383,
-          "winRate": 1.775,
-          "minutesPlayed": 6590,
-          "score": 162477
-        },
-        "duo": {
-          "wins": 95,
-          "kills": 2510,
-          "deaths": 1775,
-          "matches": 1870,
-          "kd": 1.414,
-          "winRate": 5.08,
-          "minutesPlayed": 12144,
-          "score": 309995
-        },
-        "squad": {
-          "wins": 316,
-          "kills": 4529,
-          "deaths": 3654,
-          "matches": 3970,
-          "kd": 1.239,
-          "winRate": 7.96,
-          "minutesPlayed": 21453,
-          "score": 556716
-        }
-      },
-      "season": {
-        "overall": {
-          "wins": 16,
-          "kills": 161,
-          "deaths": 67,
-          "matches": 83,
-          "kd": 2.403,
-          "winRate": 19.277,
-          "minutesPlayed": 963,
-          "score": 29956
-        },
-        "solo": {
-          "wins": 0,
-          "kills": 5,
-          "deaths": 3,
-          "matches": 3,
-          "kd": 1.667,
-          "winRate": 0,
-          "minutesPlayed": 37,
-          "score": 1119
-        },
-        "duo": {
-          "wins": 6,
-          "kills": 79,
-          "deaths": 36,
-          "matches": 42,
-          "kd": 2.194,
-          "winRate": 14.286,
-          "minutesPlayed": 470,
-          "score": 14142
-        },
-        "squad": {
-          "wins": 10,
-          "kills": 77,
-          "deaths": 28,
-          "matches": 38,
-          "kd": 2.75,
-          "winRate": 26.316,
-          "minutesPlayed": 456,
-          "score": 14695
-        }
-      }
+      "error": "500 failed to fetch the requested stats (0)"
     }
   ]
 }
