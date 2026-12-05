@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T19:30:23.055Z",
-  "checkedAt": "2026-12-05T19:30:23.055Z",
+  "updatedAt": "2026-12-05T19:40:11.917Z",
+  "checkedAt": "2026-12-05T19:40:11.917Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -90,12 +90,12 @@
           "score": 27148
         }
       },
-      "error": "500 failed to fetch account info (502)"
+      "error": "500 failed to fetch account info (503)"
     },
     {
       "name": "chop_stix02",
       "accountType": "psn",
-      "error": "500 failed to fetch account info (429)"
+      "error": "500 failed to fetch account info (503)"
     },
     {
       "name": "Kaiser2007",
@@ -185,7 +185,7 @@
           "score": 74879
         }
       },
-      "error": "500 failed to fetch account info (502)"
+      "error": "500 failed to fetch account info (503)"
     },
     {
       "name": "SirChawlz",
@@ -275,12 +275,12 @@
           "score": 0
         }
       },
-      "error": "500 failed to fetch account info (502)"
+      "error": "429 the maximum allowed requests are 3 per 1s. try again in 1 second(s)."
     },
     {
       "name": "cool_story_dawg",
       "accountType": "psn",
-      "error": "500 failed to fetch account info (502)"
+      "error": "500 failed to fetch account info (503)"
     }
   ]
 }
