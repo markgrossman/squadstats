@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2026-12-06T01:06:00.291Z",
-  "checkedAt": "2026-12-06T01:10:31.822Z",
+  "updatedAt": "2026-12-06T01:13:41.535Z",
+  "checkedAt": "2026-12-06T01:13:41.535Z",
   "players": [
     {
       "name": "Quietkoala5",
+      "configName": "quietkoala5",
       "accountType": "epic",
       "level": 89,
       "lifetime": {
@@ -93,6 +94,7 @@
     },
     {
       "name": "Chopstix_02",
+      "configName": "chop_stix02",
       "accountType": "psn",
       "level": 134,
       "lifetime": {
@@ -182,6 +184,7 @@
     },
     {
       "name": "Kaiser2007",
+      "configName": "kaiser2007",
       "accountType": "epic",
       "level": 166,
       "lifetime": {
@@ -271,6 +274,7 @@
     },
     {
       "name": "SirChawlz",
+      "configName": "sirchawlz",
       "accountType": "epic",
       "level": 1,
       "lifetime": {
@@ -360,6 +364,7 @@
     },
     {
       "name": "CoolStoryDawg",
+      "configName": "cool_story_dawg",
       "accountType": "psn",
       "level": 60,
       "lifetime": {
