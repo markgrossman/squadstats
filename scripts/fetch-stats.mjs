@@ -1,6 +1,7 @@
 // Fetches stats for every player in players.json and writes data/stats.json
 // and data/history.json. Run by .github/workflows/update-stats.yml.
 import { readFile, writeFile } from 'node:fs/promises';
+import { ZERO_MODES, sinceReset } from './season-baseline.mjs';
 
 const KEY = process.env.FORTNITE_API_KEY;
 if (!KEY) {
@@ -11,6 +12,7 @@ if (!KEY) {
 const API = 'https://fortnite-api.com/v2/stats/br/v2';
 const STATS_PATH = 'data/stats.json';
 const HISTORY_PATH = 'data/history.json';
+const BASELINE_PATH = 'data/baseline.json';
 
 const readJson = async (path, fallback) => {
   try {
@@ -37,9 +39,6 @@ async function fetchWindow(player, timeWindow) {
   return body.data;
 }
 
-const ZERO = { wins: 0, kills: 0, deaths: 0, matches: 0, kd: 0, winRate: 0, minutesPlayed: 0, score: 0 };
-const zeroModes = () => ({ overall: { ...ZERO }, solo: { ...ZERO }, duo: { ...ZERO }, squad: { ...ZERO } });
-
 // Keep only the fields the site uses, so diffs stay small.
 const pick = (m) =>
   m && {
@@ -63,6 +62,7 @@ const modes = (d) => ({
 const players = await readJson('players.json', []);
 const previous = await readJson(STATS_PATH, { players: [] });
 const history = await readJson(HISTORY_PATH, {});
+const baseline = await readJson(BASELINE_PATH, {});
 const prevByName = new Map(previous.players.map((p) => [p.name.toLowerCase(), p]));
 
 const out = [];
@@ -82,7 +82,7 @@ for (const player of players) {
       accountType: player.accountType ?? 'epic',
       level: lifetime.battlePass?.level ?? null,
       lifetime: modes(lifetime),
-      season: season ? modes(season) : zeroModes(),
+      season: sinceReset(baseline, lifetime.account.name, season ? modes(season) : ZERO_MODES()),
     };
     out.push(entry);
 
@@ -139,3 +139,4 @@ if (changed || now - lastChecked > CHECK_REFRESH_MS) {
   );
 }
 await writeFile(HISTORY_PATH, JSON.stringify(history, null, 1) + '\n');
+await writeFile(BASELINE_PATH, JSON.stringify(baseline, null, 2) + '\n');
