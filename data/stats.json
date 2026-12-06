@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T01:13:41.535Z",
-  "checkedAt": "2026-12-06T04:40:26.241Z",
+  "updatedAt": "2026-12-06T05:20:15.953Z",
+  "checkedAt": "2026-12-06T05:20:15.953Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -90,7 +90,8 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "503 the api is currently booting up, this could take up to a few minutes (usually just 20 seconds)"
     },
     {
       "name": "Chopstix_02",
@@ -180,7 +181,8 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "503 the api is currently booting up, this could take up to a few minutes (usually just 20 seconds)"
     },
     {
       "name": "Kaiser2007",
@@ -270,7 +272,8 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "503 the api is currently booting up, this could take up to a few minutes (usually just 20 seconds)"
     },
     {
       "name": "SirChawlz",
@@ -360,7 +363,8 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "429 the maximum allowed requests are 3 per 1s. try again in 1 second(s)."
     },
     {
       "name": "CoolStoryDawg",
@@ -450,7 +454,8 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      }
+      },
+      "error": "429 the maximum allowed requests are 3 per 1s. try again in 1 second(s)."
     }
   ]
 }
