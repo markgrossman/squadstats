@@ -63,11 +63,15 @@ const players = await readJson('players.json', []);
 const previous = await readJson(STATS_PATH, { players: [] });
 const history = await readJson(HISTORY_PATH, {});
 const baseline = await readJson(BASELINE_PATH, {});
-const prevByName = new Map(previous.players.map((p) => [p.name.toLowerCase(), p]));
+// The API's spelling of a name can differ from players.json (chop_stix02 comes back
+// as Chopstix_02), so match saved entries on the configured name, or failing that
+// ignore case and underscores.
+const key = (name) => name.toLowerCase().replaceAll('_', '');
+const prevByName = new Map(previous.players.map((p) => [key(p.configName ?? p.name), p]));
 
 const out = [];
 for (const player of players) {
-  const old = prevByName.get(player.name.toLowerCase());
+  const old = prevByName.get(key(player.name));
   try {
     const lifetime = await fetchWindow(player, 'lifetime');
     await sleep(500);
@@ -79,6 +83,7 @@ for (const player of players) {
     await sleep(500);
     const entry = {
       name: lifetime.account.name,
+      configName: player.name,
       accountType: player.accountType ?? 'epic',
       level: lifetime.battlePass?.level ?? null,
       lifetime: modes(lifetime),
@@ -112,6 +117,7 @@ for (const player of players) {
     // Keep last known good data and flag the error.
     out.push({
       ...(old ?? { name: player.name, accountType: player.accountType ?? 'epic' }),
+      configName: player.name,
       error: err.message,
     });
   }
