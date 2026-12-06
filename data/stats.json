@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06T05:20:15.953Z",
-  "checkedAt": "2026-12-06T05:20:15.953Z",
+  "updatedAt": "2026-12-06T05:30:31.246Z",
+  "checkedAt": "2026-12-06T05:30:31.246Z",
   "players": [
     {
       "name": "Quietkoala5",
       "configName": "quietkoala5",
       "accountType": "epic",
-      "level": 89,
+      "level": 1,
       "lifetime": {
         "overall": {
           "wins": 326,
@@ -90,14 +90,13 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      },
-      "error": "503 the api is currently booting up, this could take up to a few minutes (usually just 20 seconds)"
+      }
     },
     {
       "name": "Chopstix_02",
       "configName": "chop_stix02",
       "accountType": "psn",
-      "level": 134,
+      "level": 1,
       "lifetime": {
         "overall": {
           "wins": 1577,
@@ -181,14 +180,13 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      },
-      "error": "503 the api is currently booting up, this could take up to a few minutes (usually just 20 seconds)"
+      }
     },
     {
       "name": "Kaiser2007",
       "configName": "kaiser2007",
       "accountType": "epic",
-      "level": 166,
+      "level": 1,
       "lifetime": {
         "overall": {
           "wins": 1632,
@@ -272,8 +270,7 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      },
-      "error": "503 the api is currently booting up, this could take up to a few minutes (usually just 20 seconds)"
+      }
     },
     {
       "name": "SirChawlz",
@@ -363,14 +360,13 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      },
-      "error": "429 the maximum allowed requests are 3 per 1s. try again in 1 second(s)."
+      }
     },
     {
       "name": "CoolStoryDawg",
       "configName": "cool_story_dawg",
       "accountType": "psn",
-      "level": 60,
+      "level": 1,
       "lifetime": {
         "overall": {
           "wins": 511,
@@ -454,8 +450,7 @@
           "minutesPlayed": 0,
           "score": 0
         }
-      },
-      "error": "429 the maximum allowed requests are 3 per 1s. try again in 1 second(s)."
+      }
     }
   ]
 }
