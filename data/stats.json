@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T04:50:20.416Z",
-  "checkedAt": "2026-12-09T04:50:20.416Z",
+  "updatedAt": "2026-12-09T05:00:22.300Z",
+  "checkedAt": "2026-12-09T05:00:22.300Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -10,23 +10,23 @@
       "lifetime": {
         "overall": {
           "wins": 327,
-          "kills": 4041,
-          "deaths": 930,
-          "matches": 1257,
-          "kd": 4.345,
-          "winRate": 26.014,
-          "minutesPlayed": 14242,
-          "score": 503304
+          "kills": 4046,
+          "deaths": 931,
+          "matches": 1258,
+          "kd": 4.346,
+          "winRate": 25.994,
+          "minutesPlayed": 14256,
+          "score": 503768
         },
         "solo": {
           "wins": 48,
-          "kills": 1834,
-          "deaths": 323,
-          "matches": 371,
-          "kd": 5.678,
-          "winRate": 12.938,
-          "minutesPlayed": 3857,
-          "score": 136072
+          "kills": 1839,
+          "deaths": 324,
+          "matches": 372,
+          "kd": 5.676,
+          "winRate": 12.903,
+          "minutesPlayed": 3871,
+          "score": 136536
         },
         "duo": {
           "wins": 62,
@@ -52,23 +52,23 @@
       "season": {
         "overall": {
           "wins": 1,
-          "kills": 12,
-          "deaths": 0,
-          "matches": 1,
-          "kd": 0,
-          "winRate": 100,
-          "minutesPlayed": 18,
-          "score": 825
+          "kills": 17,
+          "deaths": 1,
+          "matches": 2,
+          "kd": 17,
+          "winRate": 50,
+          "minutesPlayed": 32,
+          "score": 1289
         },
         "solo": {
           "wins": 1,
-          "kills": 12,
-          "deaths": 0,
-          "matches": 1,
-          "kd": 0,
-          "winRate": 100,
-          "minutesPlayed": 18,
-          "score": 825
+          "kills": 17,
+          "deaths": 1,
+          "matches": 2,
+          "kd": 17,
+          "winRate": 50,
+          "minutesPlayed": 32,
+          "score": 1289
         }
       }
     },
