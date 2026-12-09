@@ -1,4 +1,4 @@
 [
-  { "label": "Squad wins this season", "metric": "wins", "mode": "overall", "target": 375 },
-  { "label": "Squad kills this season", "metric": "kills", "mode": "overall", "target": 5000 }
+  { "label": "Squad wins this season", "metric": "wins", "mode": "overall", "target": 325 },
+  { "label": "Squad kills this season", "metric": "kills", "mode": "overall", "target": 4250 }
 ]
