@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T05:20:19.740Z",
-  "checkedAt": "2026-12-09T05:20:19.740Z",
+  "updatedAt": "2026-12-09T05:30:19.977Z",
+  "checkedAt": "2026-12-09T05:30:19.977Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -10,13 +10,13 @@
       "lifetime": {
         "overall": {
           "wins": 327,
-          "kills": 4051,
-          "deaths": 932,
-          "matches": 1259,
-          "kd": 4.347,
-          "winRate": 25.973,
-          "minutesPlayed": 14267,
-          "score": 504116
+          "kills": 4052,
+          "deaths": 934,
+          "matches": 1261,
+          "kd": 4.338,
+          "winRate": 25.932,
+          "minutesPlayed": 14281,
+          "score": 504513
         },
         "solo": {
           "wins": 48,
@@ -30,13 +30,13 @@
         },
         "duo": {
           "wins": 62,
-          "kills": 594,
-          "deaths": 196,
-          "matches": 258,
-          "kd": 3.031,
-          "winRate": 24.031,
-          "minutesPlayed": 3122,
-          "score": 102755
+          "kills": 595,
+          "deaths": 198,
+          "matches": 260,
+          "kd": 3.005,
+          "winRate": 23.846,
+          "minutesPlayed": 3136,
+          "score": 103152
         },
         "squad": {
           "wins": 159,
@@ -52,13 +52,13 @@
       "season": {
         "overall": {
           "wins": 1,
-          "kills": 22,
-          "deaths": 2,
-          "matches": 3,
-          "kd": 11,
-          "winRate": 33.333,
-          "minutesPlayed": 43,
-          "score": 1637
+          "kills": 23,
+          "deaths": 4,
+          "matches": 5,
+          "kd": 5.75,
+          "winRate": 20,
+          "minutesPlayed": 57,
+          "score": 2034
         },
         "solo": {
           "wins": 1,
@@ -72,13 +72,13 @@
         },
         "duo": {
           "wins": 0,
-          "kills": 5,
-          "deaths": 1,
-          "matches": 1,
-          "kd": 5,
+          "kills": 6,
+          "deaths": 3,
+          "matches": 3,
+          "kd": 2,
           "winRate": 0,
-          "minutesPlayed": 11,
-          "score": 348
+          "minutesPlayed": 25,
+          "score": 745
         }
       }
     },
@@ -90,13 +90,13 @@
       "lifetime": {
         "overall": {
           "wins": 1578,
-          "kills": 33337,
-          "deaths": 14791,
-          "matches": 16369,
+          "kills": 33341,
+          "deaths": 14793,
+          "matches": 16371,
           "kd": 2.254,
-          "winRate": 9.64,
-          "minutesPlayed": 168259,
-          "score": 3918039
+          "winRate": 9.639,
+          "minutesPlayed": 168273,
+          "score": 3918470
         },
         "solo": {
           "wins": 17,
@@ -110,13 +110,13 @@
         },
         "duo": {
           "wins": 228,
-          "kills": 6262,
-          "deaths": 4252,
-          "matches": 4480,
+          "kills": 6266,
+          "deaths": 4254,
+          "matches": 4482,
           "kd": 1.473,
-          "winRate": 5.089,
-          "minutesPlayed": 40974,
-          "score": 984712
+          "winRate": 5.087,
+          "minutesPlayed": 40988,
+          "score": 985143
         },
         "squad": {
           "wins": 1169,
@@ -132,23 +132,23 @@
       "season": {
         "overall": {
           "wins": 1,
-          "kills": 19,
-          "deaths": 6,
-          "matches": 7,
-          "kd": 3.167,
-          "winRate": 14.286,
-          "minutesPlayed": 65,
-          "score": 2119
+          "kills": 23,
+          "deaths": 8,
+          "matches": 9,
+          "kd": 2.875,
+          "winRate": 11.111,
+          "minutesPlayed": 79,
+          "score": 2550
         },
         "duo": {
           "wins": 1,
-          "kills": 19,
-          "deaths": 6,
-          "matches": 7,
-          "kd": 3.167,
-          "winRate": 14.286,
-          "minutesPlayed": 65,
-          "score": 2119
+          "kills": 23,
+          "deaths": 8,
+          "matches": 9,
+          "kd": 2.875,
+          "winRate": 11.111,
+          "minutesPlayed": 79,
+          "score": 2550
         }
       }
     },
