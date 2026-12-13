@@ -528,8 +528,14 @@ function renderBox() {
     return { ...base, min: days[0], q1: quantile(days, 0.25), med: quantile(days, 0.5), q3: quantile(days, 0.75), max: days.at(-1), life: last.kills / last.matches };
   });
   const ready = rows.filter((r) => r.med !== undefined);
-  el.hidden = !ready.length;
-  if (!ready.length) return;
+  el.hidden = false;
+  if (!ready.length) {
+    const best = Math.max(0, ...rows.map((r) => r.n));
+    el.innerHTML = `<h2>Consistency · daily kills per match</h2>
+      <div class="howto" style="margin-top:0;padding-top:0;border-top:0"><p>Unlocks once a player has ${BOX_MIN_DAYS} days with ${BOX_MIN_MATCHES}+ matches. The closest so far is at ${best} of ${BOX_MIN_DAYS}.</p>
+      <p>Then it will show how steady or streaky each player's days are.</p></div>`;
+    return;
+  }
   ready.sort((a, b) => b.med - a.med);
   const ordered = [...ready, ...rows.filter((r) => r.med === undefined)];
   const top = Math.ceil(Math.max(...ready.flatMap((r) => [r.max, r.life])));
