@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T21:40:20.935Z",
-  "checkedAt": "2026-12-13T04:10:29.285Z",
+  "updatedAt": "2026-12-13T04:30:19.988Z",
+  "checkedAt": "2026-12-13T04:30:19.988Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -160,23 +160,23 @@
       "lifetime": {
         "overall": {
           "wins": 1633,
-          "kills": 30533,
-          "deaths": 13945,
-          "matches": 15578,
-          "kd": 2.19,
-          "winRate": 10.483,
-          "minutesPlayed": 137380,
-          "score": 3565426
+          "kills": 30534,
+          "deaths": 13946,
+          "matches": 15579,
+          "kd": 2.189,
+          "winRate": 10.482,
+          "minutesPlayed": 137383,
+          "score": 3565512
         },
         "solo": {
           "wins": 37,
-          "kills": 1768,
-          "deaths": 1260,
-          "matches": 1297,
+          "kills": 1769,
+          "deaths": 1261,
+          "matches": 1298,
           "kd": 1.403,
-          "winRate": 2.853,
-          "minutesPlayed": 8273,
-          "score": 215173
+          "winRate": 2.851,
+          "minutesPlayed": 8276,
+          "score": 215259
         },
         "duo": {
           "wins": 236,
@@ -202,23 +202,23 @@
       "season": {
         "overall": {
           "wins": 1,
-          "kills": 26,
-          "deaths": 9,
-          "matches": 10,
-          "kd": 2.889,
-          "winRate": 10,
-          "minutesPlayed": 99,
-          "score": 3156
+          "kills": 27,
+          "deaths": 10,
+          "matches": 11,
+          "kd": 2.7,
+          "winRate": 9.091,
+          "minutesPlayed": 102,
+          "score": 3242
         },
         "solo": {
           "wins": 0,
-          "kills": 20,
-          "deaths": 4,
-          "matches": 4,
-          "kd": 5,
+          "kills": 21,
+          "deaths": 5,
+          "matches": 5,
+          "kd": 4.2,
           "winRate": 0,
-          "minutesPlayed": 43,
-          "score": 1511
+          "minutesPlayed": 46,
+          "score": 1597
         },
         "duo": {
           "wins": 1,
