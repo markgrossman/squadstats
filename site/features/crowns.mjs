@@ -54,7 +54,7 @@ export function weekCrowns(history, monday, now) {
   const crowns = {};
   for (const { key } of CROWNS) {
     const pool = rows.filter((r) => r[key] != null).sort((a, b) => b[key] - a[key] || (a.name < b.name ? -1 : 1));
-    const base = { eligible: pool.length, winners: [], value: null, runnerUp: null, gap: null };
+    const base = { finished, eligible: pool.length, winners: [], value: null, runnerUp: null, gap: null };
     if (pool.length < 2) { crowns[key] = { ...base, status: finished ? 'short' : 'open' }; continue; }
     const top = pool[0][key];
     // A crown is for doing something: nobody gets it for being the least-bad.
@@ -89,6 +89,18 @@ export function seasonCrowns(history, seasonStart, now) {
 const dayLabel = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const who = (n) => `<i class="dot" style="background:${PLAYER_COLORS[ci(n)]}"></i>${esc(n)}`;
 
+// What to say when 2+ players qualified but nobody earned the crown. Kind, and open
+// while the week is still running.
+export function noCrownText(key, finished) {
+  const title = finished ? 'No crown this week' : 'Up for grabs';
+  const note = {
+    kpm: finished ? 'No kills recorded this week' : 'No kills recorded yet',
+    winRate: finished ? 'No wins recorded this week' : 'No wins recorded yet',
+    improve: finished ? 'Nobody beat their lifetime average' : 'Nobody is above their lifetime average yet',
+  }[key];
+  return { title, note };
+}
+
 function crownRow(def, c) {
   let body;
   if (c.winners.length) {
@@ -101,7 +113,8 @@ function crownRow(def, c) {
   } else if (c.status === 'short') {
     body = `<div class="cr-state">Not enough players</div><small>Needed 2 with ${MIN_MATCHES}+ matches</small>`;
   } else {
-    body = `<div class="cr-state">No crown this week</div><small>Nobody beat their lifetime average</small>`;
+    const t = noCrownText(def.key, c.finished);
+    body = `<div class="cr-state">${t.title}</div><small>${t.note}</small>`;
   }
   const val = c.value == null ? '' : `<div class="cr-v">${def.fmt(c.value)}</div>`;
   return `<div class="cr${c.winners.length ? '' : ' none'}"><div class="cr-l"><b>${def.label}</b>${def.hint ? `<small>${def.hint}</small>` : ''}</div>

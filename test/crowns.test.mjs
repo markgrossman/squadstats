@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { weekCrowns, seasonCrowns, weekStartMs, windowGains } from '../site/features/crowns.mjs';
-import { parsePair, choosePair, sharedNights, figures } from '../site/features/head-to-head.mjs';
+import { weekCrowns, seasonCrowns, weekStartMs, windowGains, noCrownText } from '../site/features/crowns.mjs';
+import { comparablePlayers, parsePair, choosePair, sharedNights, figures } from '../site/features/head-to-head.mjs';
 import { matchEvents } from '../lib/matches.mjs';
 
 // Made-up history. Week of Mon 7 Dec 2026 starts 14:00 UTC; the week after, 14 Dec.
@@ -137,4 +137,37 @@ test('figures handle no matches and no deaths', () => {
   assert.equal(figures({ matches: 0, wins: 0, kills: 0, deaths: 0 }), null);
   assert.equal(figures(null), null);
   assert.equal(figures({ matches: 4, wins: 1, kills: 8, deaths: 0 }).kd, 8);
+});
+
+test('each crown has its own kind wording when nobody earns it, finished or running', () => {
+  const zeroHist = {
+    A: [snap('2026-12-07T13:00:00Z', 10, 0, 0), snap('2026-12-09T00:00:00Z', 20, 0, 0)],
+    B: [snap('2026-12-07T13:00:00Z', 10, 0, 0), snap('2026-12-09T00:00:00Z', 20, 0, 0)],
+  };
+  for (const [now, finished] of [['2026-12-20T00:00:00Z', true], ['2026-12-09T12:00:00Z', false]]) {
+    const w = weekCrowns(zeroHist, '2026-12-07', T(now));
+    for (const k of ['kpm', 'winRate']) {
+      assert.equal(w.crowns[k].status, 'none');
+      assert.equal(w.crowns[k].finished, finished);
+    }
+    const t = (k) => noCrownText(k, w.crowns[k].finished);
+    assert.equal(t('kpm').title, finished ? 'No crown this week' : 'Up for grabs');
+    assert.match(t('kpm').note, /kills/);
+    assert.match(t('winRate').note, /wins/);
+    assert.match(t('improve').note, /lifetime average/);
+    assert.equal(t('winRate').title, t('kpm').title);
+  }
+  assert.doesNotMatch(noCrownText('winRate', true).note, /lifetime/);
+  assert.doesNotMatch(noCrownText('kpm', false).title, /No crown/);
+});
+
+test('players with an error but last known stats stay comparable', () => {
+  const ps = [
+    { name: 'A', lifetime: { overall: { matches: 1 } } },
+    { name: 'B', error: 'API down', lifetime: { overall: { matches: 2 } } },
+    { name: 'C', error: 'never fetched' },
+    { name: 'D', lifetime: {} },
+  ];
+  assert.deepEqual(comparablePlayers(ps).map((p) => p.name), ['A', 'B']);
+  assert.deepEqual(comparablePlayers(undefined), []);
 });
