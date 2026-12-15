@@ -4,6 +4,8 @@
   --display:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
 }
 * { box-sizing: border-box; }
+/* Keep room for a scrollbar, so short and long tabs line up. */
+html { scrollbar-gutter:stable; }
 [hidden] { display:none !important; }
 body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.4 system-ui,sans-serif; -webkit-text-size-adjust:100%; }
 main { max-width:680px; margin:0 auto; padding:28px max(16px, env(safe-area-inset-right)) 56px max(16px, env(safe-area-inset-left)); }
@@ -165,6 +167,8 @@ h1 { margin:0; font:800 3.4rem/.9 var(--display); text-transform:uppercase; lett
   h1 { font-size:4.6rem; }
   .controls { flex-direction:row; flex-wrap:wrap; }
   .controls .seg { flex:1 1 auto; }
+  /* The tabs keep a row to themselves, so they don't move when the leaderboard's filters appear. */
+  .controls #view { flex-basis:100%; }
   .sortrow { flex:1 0 100%; margin:0; padding:0; }
   .tiles { grid-template-columns:repeat(5, 1fr); }
   .tiles.n4 { grid-template-columns:repeat(4, 1fr); }

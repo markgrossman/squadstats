@@ -1,5 +1,6 @@
 // Opens the page in Chrome at phone and desktop widths, visits every tab, saves
-// screenshots and fails on errors, missing player cards or sideways scrolling.
+// screenshots and fails on errors, missing player cards, sideways scrolling
+// or a menu that moves between tabs.
 //   node scripts/check-page.mjs [SCREENSHOT_DIR]
 // Set CHROME to the browser's path if it isn't found.
 import { spawn } from 'node:child_process';
@@ -106,12 +107,17 @@ try {
     await send('Page.navigate', { url: `${base}/?w=${width}#board` });
     if (!await waitFor(`document.querySelectorAll('#card-leaderboard .player').length === ${players}`, `${players} player cards`)) continue;
     const tabs = await evaluate(`[...document.querySelectorAll('#view button')].map((b) => b.dataset.k)`);
+    let menu = null;
     for (const tab of tabs) {
       where = `${tab} at ${width}px`;
       await evaluate(`location.hash = '${tab}'`);
       await waitFor(`document.querySelector('#view .on')?.dataset.k === '${tab}' && document.querySelector('#cards > :not([hidden])')`, 'the tab to show a card');
       // Give late content a moment, and fonts up to 3 seconds.
       await evaluate(`Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 3000))]).then(() => new Promise((r) => setTimeout(r, 300)))`);
+      // The menu must stay put from tab to tab.
+      const place = await evaluate(`JSON.stringify([...document.querySelectorAll('#view, #view button')].map((e) => { const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round); }))`);
+      menu ??= place;
+      if (place !== menu) problems.push(`${where}: the menu moved`);
       const extra = await evaluate('document.documentElement.scrollWidth - innerWidth');
       if (extra > 0) problems.push(`${where}: page is ${extra}px too wide`);
       const { data } = await send('Page.captureScreenshot', { captureBeyondViewport: true, format: 'png' });
