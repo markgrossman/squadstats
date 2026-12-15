@@ -1,0 +1,46 @@
+.pf .pf-sec h2 { margin:0 0 10px; }
+.pf .pf-sec h3 { margin:16px 0 8px; font:700 .8rem var(--display); text-transform:uppercase; letter-spacing:.06em; opacity:.65; }
+.pf .pf-sec p { margin:0 0 10px; overflow-wrap:anywhere; }
+.pf .pf-quiet { font-size:.82rem; opacity:.7; }
+.pf-back { display:inline-flex; align-items:center; min-height:44px; margin:-8px 0 4px; color:inherit; font:700 .95rem var(--display); text-transform:uppercase; letter-spacing:.05em; }
+.pf-hero { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px; }
+.pf-hero > div { flex:1 1 auto; min-width:0; }
+.pf .pf-hero .pf-name { margin:0 0 4px; font:800 2rem/1 var(--display); text-transform:uppercase; overflow-wrap:break-word; }
+.pf-share { flex:none; min-height:44px; padding:0 16px; border:0; border-radius:999px; background:var(--fg); color:var(--bg-c); font:700 .95rem var(--display); text-transform:uppercase; letter-spacing:.05em; cursor:pointer; }
+.pf-tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(84px, 1fr)); gap:8px; }
+.pf-tile { background:rgba(0,0,0,.06); border-radius:16px; padding:10px 4px 8px; text-align:center; }
+.pf-tile b { display:block; font:800 1.5rem/1.05 var(--display); font-variant-numeric:tabular-nums; }
+.pf-tile small { font:700 .75rem var(--display); text-transform:uppercase; letter-spacing:.06em; opacity:.7; }
+.pf-chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.pf-chip { display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:999px; background:var(--bg-c); color:var(--fg); font:700 1rem var(--display); text-transform:uppercase; letter-spacing:.03em; text-decoration:none; overflow-wrap:anywhere; }
+.pf-chip.c0 { --bg-c:var(--coral); --fg:var(--ink); }
+.pf-chip.c1 { --bg-c:var(--yellow); --fg:var(--ink); }
+.pf-chip.c2 { --bg-c:var(--purple); --fg:var(--white); }
+.pf-chip.c3 { --bg-c:var(--sky); --fg:var(--ink); }
+.pf-chip.c4 { --bg-c:var(--pink); --fg:var(--ink); }
+.pf-ms + .pf-ms { margin-top:14px; }
+.pf-ms-top { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
+.pf-ms-top b { font:800 1.3rem var(--display); text-transform:uppercase; }
+.pf-ms-top span { font:700 .85rem var(--display); text-transform:uppercase; letter-spacing:.04em; opacity:.7; }
+.pf-track { height:10px; margin:6px 0; background:rgba(0,0,0,.1); border-radius:5px; overflow:hidden; }
+.pf-track i { display:block; height:100%; background:var(--ink); border-radius:5px; }
+.pf-streaks { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.pf-streaks > div { background:rgba(0,0,0,.06); border-radius:16px; padding:12px; }
+.pf-streaks b { display:block; font:800 2rem/1 var(--display); text-transform:uppercase; }
+.pf-streaks small { font:700 .78rem var(--display); text-transform:uppercase; letter-spacing:.04em; opacity:.7; }
+.pf-bests { display:grid; gap:8px; }
+.pf-best { background:rgba(0,0,0,.06); border-radius:16px; padding:10px 14px; }
+.pf-best small { display:block; font:700 .75rem var(--display); text-transform:uppercase; letter-spacing:.06em; opacity:.7; }
+.pf-best b { font:800 1.5rem/1.1 var(--display); text-transform:uppercase; }
+.pf-best em { display:block; font-style:normal; font-size:.82rem; opacity:.75; }
+.pf-badges { list-style:none; margin:0 0 10px; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:8px; }
+.pf-badge { display:flex; flex-direction:column; gap:3px; padding:10px 12px; border-radius:16px; background:rgba(0,0,0,.05); border:2px dashed rgba(0,0,0,.18); }
+.pf-badge.on { background:linear-gradient(135deg,#fff3c4,#f7c948); border:2px solid #e0a800; }
+.pf-badge b { font:800 1.1rem/1.1 var(--display); text-transform:uppercase; }
+.pf-badge abbr { text-decoration:none; font-size:.75rem; opacity:.7; }
+.pf-desc { font-size:.78rem; opacity:.75; }
+.pf-when { font:700 .78rem var(--display); text-transform:uppercase; letter-spacing:.04em; }
+.pf-badge:not(.on) { color:rgba(22,22,22,.8); }
+.pf-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.pf-badge { position:relative; }
+.pf-share:focus-visible, .pf-chip:focus-visible, .pf-back:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
