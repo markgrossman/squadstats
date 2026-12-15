@@ -20,9 +20,8 @@ h1 { margin:0; font:800 3.4rem/.9 var(--display); text-transform:uppercase; lett
 .seg button.on { background:var(--ink); color:var(--white); }
 /* Tabs are sized by their names, so a long one stays on one line. */
 #view button { flex:1 1 auto; white-space:nowrap; padding:0 6px; font-size:clamp(.8rem, 4.2vw, 1rem); }
-.sortrow { display:flex; align-items:center; gap:8px; overflow-x:auto; scrollbar-width:none; margin:0 -16px; padding:0 16px; }
-.sortrow::-webkit-scrollbar { display:none; }
-.sortrow span { flex:none; font:700 .95rem var(--display); text-transform:uppercase; letter-spacing:.05em; }
+.filters { display:flex; gap:8px; }
+.filters select { flex:1 1 auto; min-width:0; min-height:42px; appearance:none; -webkit-appearance:none; border:0; border-radius:999px; padding:0 28px 0 14px; background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0h10L5 6z' fill='%23161616'/%3E%3C/svg%3E") no-repeat right 12px center; color:var(--ink); font:700 1rem var(--display); text-transform:uppercase; letter-spacing:.03em; cursor:pointer; }
 .chip { flex:none; background:var(--white); color:var(--ink); border:0; border-radius:999px; min-height:38px; padding:0 16px; font:700 1rem var(--display); text-transform:uppercase; letter-spacing:.03em; cursor:pointer; }
 .chip.on { background:var(--ink); color:var(--white); }
 
@@ -171,7 +170,7 @@ h1 { margin:0; font:800 3.4rem/.9 var(--display); text-transform:uppercase; lett
   .controls .seg { flex:1 1 auto; }
   /* The tabs keep a row to themselves, so they don't move when the leaderboard's filters appear. */
   .controls #view { flex-basis:100%; }
-  .sortrow { flex:1 0 100%; margin:0; padding:0; }
+  .filters { flex:1 0 100%; }
   .tiles { grid-template-columns:repeat(5, 1fr); }
   .tiles.n4 { grid-template-columns:repeat(4, 1fr); }
   .tile, .tile:nth-child(n+4), .tiles.n4 .tile, .tiles.n4 .tile:nth-child(n+4) { grid-column:auto; }

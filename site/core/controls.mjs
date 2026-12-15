@@ -14,23 +14,29 @@ function segment(id, opts, current, onPick) {
   };
 }
 
-// The tabs, plus the leaderboard's own controls when it is on screen.
+// The options are only rebuilt when they change, so the dropdown keeps keyboard focus.
+function dropdown(id, opts, current, onPick) {
+  const el = document.getElementById(id);
+  const html = Object.entries(opts).map(([k, label]) => `<option value="${k}">${label}</option>`).join('');
+  if (el.dataset.html !== html) el.innerHTML = el.dataset.html = html;
+  el.value = current;
+  el.onchange = () => onPick(el.value);
+}
+
+// The tabs, plus the leaderboard's own filters when it is on screen.
 export function renderControls(tabs, rerender) {
   segment('view', Object.fromEntries(tabs.map((t) => [t.id, t.label])), state.view, (k) => {
     if (k !== state.view) location.hash = k;
   });
   document.getElementById('view').classList.toggle('many', tabs.length > 3);
   const onBoard = state.view === 'board';
-  for (const id of ['window', 'mode', 'sort']) document.getElementById(id).hidden = !onBoard;
+  document.getElementById('filters').hidden = !onBoard;
   if (!onBoard) return;
 
   const pick = (key) => (k) => { state[key] = k; rerender(); };
-  segment('window', WINDOWS, state.window, pick('window'));
-  segment('mode', MODES, state.mode, pick('mode'));
+  dropdown('window', WINDOWS, state.window, pick('window'));
+  dropdown('mode', MODES, state.mode, pick('mode'));
   const cols = sortCols();
   if (!cols.some(([k]) => k === state.sort)) state.sort = 'wins';
-  const sort = document.getElementById('sort');
-  sort.innerHTML = '<span>Rank by</span>' + cols.map(([k, label]) =>
-    `<button class="chip ${state.sort === k ? 'on' : ''}" data-k="${k}">${label}</button>`).join('');
-  sort.onclick = (e) => { if (e.target.dataset?.k) pick('sort')(e.target.dataset.k); };
+  dropdown('sort', Object.fromEntries(cols.map(([k, label]) => [k, 'By ' + label.toLowerCase()])), state.sort, pick('sort'));
 }
