@@ -1,0 +1,15 @@
+.challenges .chal + .chal { margin-top:18px; }
+.challenges .chal.done + .chal, .challenges .chal + .chal.done { margin-top:20px; }
+.chal-meta, .chal-loading { margin:-4px 0 12px; font:700 .75rem var(--display); text-transform:uppercase; letter-spacing:.04em; opacity:.65; }
+.chal-how { margin:6px 0 0; font-size:.8rem; opacity:.7; }
+.chal-who { list-style:none; margin:8px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px; }
+.chal-who li { display:flex; align-items:center; gap:6px; padding:3px 10px 3px 8px; border-radius:999px; background:rgba(0,0,0,.07); font-size:.8rem; max-width:100%; }
+.chal-who li i { width:10px; height:10px; border-radius:50%; flex:none; }
+.chal-who li b { font-variant-numeric:tabular-nums; }
+.chal-who li span { opacity:.6; }
+.chal-past { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.chal-past li { display:flex; flex-direction:column; align-items:center; min-width:56px; padding:6px 10px; border-radius:14px; background:rgba(0,0,0,.07); }
+.chal-past li b { font:800 1.05rem var(--display); }
+.chal-past li span { font-size:.7rem; opacity:.65; }
+.chal-past li.all { background:linear-gradient(135deg,#fff3c4,#f7c948); box-shadow:0 0 0 2px #e0a800; }
+.chal-past li.all span { opacity:.85; }
