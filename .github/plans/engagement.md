@@ -1,6 +1,6 @@
 # Plan: make Squad Stats the page the squad opens every night
 
-Twelve steps, one PR each. Steps 1 and 2 come first and can be built at the same time. After both are merged, steps 3–12 can be built in any order, by different agents, in parallel.
+Eleven steps, one PR each. Steps 1 and 2 come first and can be built at the same time. After both are merged, steps 3–11 can be built in any order, by different agents, in parallel.
 
 To hand off a step, tell an agent: *"Do step N of `.github/plans/engagement.md`. Read the shared rules first. Open a PR, don't merge it."*
 
@@ -8,7 +8,7 @@ To hand off a step, tell an agent: *"Do step N of `.github/plans/engagement.md`.
 
 Today the page answers "who has the most wins?". That changes slowly, so there is little reason to come back. The plan adds three reasons:
 
-1. **After a session:** "How did we do last night?" (steps 3, 11, 12)
+1. **After a session:** "How did we do last night?" (steps 3, 11)
 2. **During the week:** "What are we chasing, and who's ahead?" (steps 4, 6, 7)
 3. **Between matches:** "Who do we win with, and where do we drop?" (steps 5, 10)
 
@@ -28,7 +28,7 @@ Measured on 14 Dec 2026 from `data/history.json` and the archived season.
 
 **PRs**
 - Branch from the latest `main` as `engage/NN-short-name`. One step per PR. Never merge; Mark reviews and merges. Merging to `main` publishes the site.
-- Don't start steps 3–12 until the steps they need are merged. Don't stack PRs.
+- Don't start steps 3–11 until the steps they need are merged. Don't stack PRs.
 - Edit only the files your step owns. If you need a change elsewhere, say so in the PR instead of making it.
 - Never commit changes to `data/stats.json`, `data/history.json` or `data/baseline.json`. The bot rewrites them every few minutes. Discard any changes from local runs.
 - The PR description says what changed, how it was checked, and anything left out.
@@ -63,9 +63,8 @@ Measured on 14 Dec 2026 from `data/history.json` and the archived season.
 | 9 | Past seasons | 1 | M |
 | 10 | Drop picker | 1 | S |
 | 11 | Shareable night pages | 1, 2 | M |
-| 12 | Recap posted to group chat | 1, 2 | M |
 
-If you only want a few, do 1, 2, 3, 12 and 4 in that order.
+If you only want a few, do 1, 2, 3, 11 and 4 in that order.
 
 ---
 
@@ -92,7 +91,7 @@ If you only want a few, do 1, 2, 3, 12 and 4 in that order.
 - A tab whose new features are all stubs stays hidden. Existing `goals` alone doesn't make Home appear. Once Home appears, it is the default tab.
 - Add `data/archive/index.json`, listing archived season folders, because a static site can't list a directory. Make `new-season.mjs` add to it. `site/core/archive.mjs` exports `loadArchives()`, which loads them once, on first use, and skips any that fail. Steps 4, 5 and 9 use it.
 - Support links: `#home`, `#board`, `#squad`, `#trends`, `#seasons`, and `#player/<name>`, which opens a stub `site/features/profile.mjs` (fall back to the leaderboard while it is a stub). Anything after `?` in the hash is passed to features as `ctx.params`. Back and forward must work.
-- Add `scripts/after-update.mjs`, run after the fetch step in `update-stats.yml`. It runs `scripts/jobs/night-page.mjs`, then `scripts/jobs/chat-recap.mjs` (both stubs). A failing job logs a warning and never blocks the stats commit. Change the commit step to `git add data night`, and pass the optional secret `DISCORD_WEBHOOK_URL` to this step only.
+- Add `scripts/after-update.mjs`, run after the fetch step in `update-stats.yml`. It runs `scripts/jobs/night-page.mjs` (a stub). A failing job logs a warning and never blocks the stats commit. Change the commit step to `git add data night`.
 - Add `.github/workflows/test.yml` for pull requests: read-only permissions, no secrets, runs `node --test`, loads the page in the runner's Chrome, fails if no player cards appear, and uploads 375px and 1000px screenshots as an artifact for review.
 
 **Accept when:** the live page looks and behaves the same as before on every window, mode, sort and tab, no new tab is visible, `new-season.mjs` run in a scratch copy updates the archive index, and the update workflow still passes when run by hand after merge.
@@ -141,7 +140,7 @@ Also test daylight-saving changes, empty history, a single snapshot and an ambig
 - The newest night with matches, titled "Tonight so far", "Last night" or the date, depending on its age and whether it has finished.
 - Shared wins, kills and matches, and how the night ranks: "3rd-best kill night this season".
 - Each player's matches, kills and wins, with one highlight each. Pick from: most kills, best kills per match (3+ matches), biggest single match (`exact` only), most improved on their own lifetime kills per match.
-- Arrows to step back through earlier nights this season, and a Share button (Web Share, falling back to copying the link). The link is `/night/YYYY-MM-DD/` if that page exists, otherwise `/#home`.
+- Arrows to step back through earlier nights this season, and a Share button (Web Share, falling back to copying). It shares a one-line recap, such as "2 shared wins, 61 kills, 19 matches", plus a link. The link is `/night/YYYY-MM-DD/` if that page exists, otherwise `/#home`.
 
 **Accept when:** 2026-12-13 shows 3 players, 19 matches and 61 kills, every player who played has a highlight, and a one-player night reads naturally.
 
@@ -245,7 +244,7 @@ Also test daylight-saving changes, empty history, a single snapshot and an ambig
 
 ## Step 11: Shareable night pages
 
-**Why:** a link with a fresh picture gets opened. Today every link shows the same image, whatever chat app you use.
+**Why:** people forget to visit pages, but they read the group chat. A link with a fresh picture gets opened, and it works in any chat app. Today every link shows the same image. With step 3's Share button, posting the recap takes a couple of taps.
 
 **Owns:** `scripts/jobs/night-page.mjs`, `scripts/templates/night-card.html`, `test/night-page.test.mjs`
 
@@ -256,27 +255,18 @@ Also test daylight-saving changes, empty history, a single snapshot and an ambig
 
 **Accept when:** running twice changes nothing the second time, a missing Chrome doesn't block the stats commit, and the PR shows a sample card for 2026-12-13.
 
-## Step 12: Recap posted to group chat
-
-**Why:** people forget to visit pages, but they read the group chat. I expect this to bring people back more than anything else here.
-
-**Owns:** `scripts/jobs/chat-recap.mjs`, `data/posted.json`, `test/chat-recap.test.mjs`
-
-**Build**
-- When `finishedNight` returns a night with 3+ matches, post one message to a Discord webhook: shared wins, kills, the top performer, any milestone passed, and a link (the night page if it exists, otherwise the home page).
-- On the first run of a new week, post last week's totals and leaders.
-- Save the night and message ID in `data/posted.json`. If the squad plays on after the recap, edit that message instead of posting again.
-- Do nothing if `DISCORD_WEBHOOK_URL` is missing. Never log the URL. Disable mentions. On first run, don't post old nights.
-- Add a `--dry-run` flag that prints the message. Test against a fake server, never the real webhook.
-
-**Mark's part:** create a webhook in the Discord channel and add it as `DISCORD_WEBHOOK_URL` in the repo's `Prod` environment.
-
-**Accept when:** tests cover first run, repeat run, edited recap, webhook failure and missing secret, and the PR includes sample messages.
-
 ---
+
+## Decisions
+
+Confirmed by Mark on 14 Dec 2026:
+- Home replaces the leaderboard as the default tab once its first new feature lands.
+- Everyone is on Pacific time, so squad nights use it.
+- The squad doesn't use Discord. Recaps reach the chat through shared links.
 
 ## Left out on purpose
 
+- **Posting to the chat automatically.** The squad doesn't use Discord, so someone taps Share instead.
 - **Voting, predictions and reactions.** They need somewhere to save data and a way to stop strangers writing to it. Revisit if the squad uses what's here.
 - **More charts.** Trends already has five cards, and none of them bring people back.
 - **Item shop.** Fortnite already shows it, and it isn't about your squad.
@@ -284,7 +274,7 @@ Also test daylight-saving changes, empty history, a single snapshot and an ambig
 
 ## How to tell if it worked
 
-The site has no visitor tracking and this plan doesn't add any. Four weeks after steps 3, 4 and 12 are live, compare:
+The site has no visitor tracking and this plan doesn't add any. Four weeks after steps 3, 4 and 11 are live, compare:
 - Nights a week with 3+ players (38 of 59 recorded nights in the archive).
 - Matches a week (137 on average over the five weeks from 2 Nov).
-- Whether people share or reply to recaps in the chat. This is the best sign, since play also rises and falls with holidays and new seasons.
+- Whether people share or reply to recap links in the chat. This is the best sign, since play also rises and falls with holidays and new seasons.
