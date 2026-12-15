@@ -31,3 +31,5 @@
 .st-row span:nth-child(n+3) { text-align:right; }
 .st-row .nm { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; text-transform:uppercase; }
 @media (prefers-reduced-motion: reduce) { .ps summary::before { transition:none; } }
+/* These badges sit outside a player card, which is where .award gets its colours. */
+.seasons .badge.award { background:var(--ink); color:var(--white); }
