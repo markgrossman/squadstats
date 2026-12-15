@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { describeNight, highlights, killRank, lifetimeKpmBefore, neighbours, nightTitle, recap, seasonModel, winBreakdown } from '../site/features/last-night.mjs';
+import { describeNight, highlights, killRank, lifetimeKpmBefore, neighbours, noteText, nightTitle, recap, seasonModel, winBreakdown } from '../site/features/last-night.mjs';
 
 const archive = JSON.parse(await readFile(new URL('../data/archive/2026-11-01_2026-12-05/history.json', import.meta.url), 'utf8'));
 
@@ -119,4 +119,14 @@ test('a past night from the archive stays put', () => {
   assert.ok(d.wins.shared <= d.wins.playerWins);
   assert.ok(d.players.every((p) => p.highlight.text));
   assert.equal(recap(d), d.recap);
+});
+
+test('the note under the tiles only says what is worth saying', () => {
+  assert.equal(noteText(1, { shared: 0, solo: 0, other: 0, playerWins: 0 }), '');
+  assert.equal(noteText(1, { shared: 0, solo: 1, other: 0, playerWins: 1 }), '');
+  const plain = noteText(3, { shared: 2, solo: 0, other: 0, playerWins: 6 });
+  assert.match(plain, /played together \(inferred\), counted once\. Matches add up each player’s own games\.$/);
+  const both = noteText(3, { shared: 2, solo: 1, other: 2, playerWins: 9 });
+  assert.match(both, /Also 1 solo win and 2 wins with no lineup we could work out\.$/);
+  assert.equal((both.match(/inferred/g) ?? []).length, 1);
 });

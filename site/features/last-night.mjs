@@ -59,6 +59,15 @@ export function winBreakdown(night, events, lineups) {
   return { shared, solo, other, playerWins };
 }
 
+// The explanation under the tiles. A one-player night has nothing to explain: the
+// Wins tile already counts every win.
+export function noteText(playerCount, wins) {
+  if (playerCount < 2) return '';
+  const extra = [wins.solo > 0 && plural(wins.solo, 'solo win'), wins.other > 0 && `${plural(wins.other, 'win')} with no lineup we could work out`].filter(Boolean);
+  return 'Shared wins are matches won by players who played together (inferred), counted once. Matches add up each player’s own games.'
+    + (extra.length ? ` Also ${extra.join(' and ')}.` : '');
+}
+
 // "3rd-best kill night this season", or null when it wouldn't be much to cheer about.
 export function killRank(night, seasonNights) {
   const mine = seasonNights.find((n) => n.night === night);
@@ -182,13 +191,14 @@ function draw(el, ctx, model, focus) {
   const title = nightTitle(night, ctx.now, finished);
   const solo = d.players.length === 1;
   const w = d.wins;
-  const extra = [w.solo > 0 && plural(w.solo, 'solo win'), w.other > 0 && `${plural(w.other, 'win')} with no lineup we could work out`].filter(Boolean);
+  const sub = [title === dateLabel(night) ? '' : dateLabel(night), solo ? '' : plural(d.players.length, 'player')].filter(Boolean).join(' · ');
+  const note = noteText(d.players.length, w);
   const stale = ctx.data?.players?.some((p) => p.error);
   const arrow = (id, target, glyph, label) => `<button type="button" class="ln-arrow" data-ln="${id}" ${target ? `data-night="${target}" aria-label="${label}, ${dateLabel(target)}"` : `disabled aria-label="${label} (none)"`}>${glyph}</button>`;
 
   el.innerHTML = `<div class="ln-head">
       ${arrow('earlier', earlier, '←', 'Earlier night')}
-      <div class="ln-title"><h2>${esc(title)}</h2><span>${esc(dateLabel(night))}${solo ? '' : ` · ${plural(d.players.length, 'player')}`}</span></div>
+      <div class="ln-title"><h2>${esc(title)}</h2>${sub ? `<span>${esc(sub)}</span>` : ''}</div>
       ${arrow('later', later, '→', 'Later night')}
     </div>
     <div class="totals ln-totals">
@@ -196,7 +206,7 @@ function draw(el, ctx, model, focus) {
       <div><b>${d.kills}</b><small>Kills</small></div>
       <div><b>${d.matches}</b><small>Matches</small></div>
     </div>
-    <p class="ln-note">${solo ? '' : `Shared wins are matches won by players who played together (inferred), counted once. `}${solo ? 'Matches' : 'Matches add up each player’s own games'}${extra.length ? `. Also ${extra.join(' and ')}` : ''}.</p>
+    ${note ? `<p class="ln-note">${esc(note)}</p>` : ''}
     ${d.rank ? `<p class="ln-rank">${esc(d.rank)}</p>` : ''}
     <ul class="ln-players">${d.players.map((p) => `<li>
       <i class="dot" style="background:${PLAYER_COLORS[ci(p.name)]}"></i>
