@@ -24,11 +24,15 @@ jobs:
       - run: node scripts/fetch-stats.mjs
         env:
           FORTNITE_API_KEY: ${{ secrets.FORTNITE_API_KEY }}
+      # Extras built from the new stats. They must never hold up the stats commit.
+      - run: node scripts/after-update.mjs
+        continue-on-error: true
+        timeout-minutes: 3
       - name: Commit changes
         run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"
-          git add data
+          git add data night
           git diff --cached --quiet && exit 0
           git commit -m "Update stats"
           # Someone may have pushed while this ran; rebase onto it instead of failing.
