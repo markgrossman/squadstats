@@ -33,6 +33,9 @@ h1 { margin:0; font:800 3.4rem/.9 var(--display); text-transform:uppercase; lett
 .player.c2 { --bg-c:var(--purple); --fg:var(--white); --tile:rgba(255,255,255,.18); --track:rgba(255,255,255,.25); --fill:var(--white); --badge:rgba(255,255,255,.2); }
 .player.c3 { --bg-c:var(--sky); --fg:var(--ink); --tile:rgba(255,255,255,.4); --track:rgba(0,0,0,.14); --fill:var(--ink); --badge:rgba(255,255,255,.45); }
 .player.c4 { --bg-c:var(--pink); --fg:var(--ink); --tile:rgba(255,255,255,.4); --track:rgba(0,0,0,.14); --fill:var(--ink); --badge:rgba(255,255,255,.45); }
+.list .player { cursor:pointer; }
+.player .name a { color:inherit; text-decoration:none; }
+.player .detail { cursor:auto; }
 .head { display:flex; align-items:center; gap:10px; }
 .rank { flex:none; width:36px; height:36px; border-radius:50%; display:grid; place-items:center; font:800 1.4rem var(--display); background:var(--fg); color:var(--bg-c); }
 .who { flex:1; min-width:0; }

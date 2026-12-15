@@ -26,6 +26,9 @@ function computeAwards(rows) {
   return out;
 }
 
+const profileHref = (name) => '#player/' + encodeURIComponent(name);
+const profileLink = (name) => `<a href="${profileHref(name)}">${esc(name)}</a>`;
+
 function modesTable(p) {
   const head = `<div class="mrow hd"><span></span>${['Wins', 'Kills', 'K/D', 'Win %', 'Games'].map((l) => `<span>${l}</span>`).join('')}</div>`;
   const body = Object.entries(MODES).map(([m, label]) => {
@@ -61,7 +64,7 @@ function idleRow(p) {
   const mode = state.mode === 'overall' ? '' : MODES[state.mode].toLowerCase() + ' ';
   const msg = p.error && !p.season ? 'No data yet' : `No ${mode}matches ${when}`;
   return `<article class="player idle c${ci(p.name)}" data-name="${esc(p.name)}">
-    <div class="name">${esc(p.name)}</div>
+    <div class="name">${profileLink(p.name)}</div>
     ${p.error ? `<span class="badge err" data-tip="${esc('Could not refresh, showing last known stats · ' + p.error)}">stale</span>` : ''}
     <div class="idle-msg">${msg}</div></article>`;
 }
@@ -90,7 +93,7 @@ export function render(el) {
       <div class="head">
         <div class="rank">${rank}</div>
         <div class="who">
-          <div class="name">${esc(p.name)}</div>
+          <div class="name">${profileLink(p.name)}</div>
           <div class="meta">
             <span class="badge">${PLATFORM[p.accountType] ?? esc(p.accountType)}</span>
             ${p.error ? `<span class="badge err" data-tip="${esc('Could not refresh, showing last known stats · ' + p.error)}">stale</span>` : ''}
@@ -111,15 +114,26 @@ export function render(el) {
       </div>
     </article>`;
   }).join('');
-  el.onclick = toggleDetails;
+  el.onclick = onTap;
   return true;
 }
 
-// Toggle details in place so the page doesn't re-render (and jump).
-function toggleDetails(e) {
+// A tap on a card opens the player's profile. The Details button and what it opens,
+// and badges with tooltips, keep their own behavior.
+function onTap(e) {
+  const card = e.target.closest('.player');
+  if (!card) return;
   const btn = e.target.closest('.more');
-  if (!btn) return;
-  const card = btn.closest('.player');
+  if (btn) return toggleDetails(card, btn);
+  // The name is a real link, for keyboards and opening in a new tab.
+  if (e.target.closest('a')) { if (!e.metaKey && !e.ctrlKey && !e.shiftKey) scrollTo(0, 0); return; }
+  if (e.target.closest('.detail, [data-tip]')) return;
+  location.hash = profileHref(card.dataset.name);
+  scrollTo(0, 0);
+}
+
+// Toggle details in place so the page doesn't re-render (and jump).
+function toggleDetails(card, btn) {
   const open = card.classList.toggle('open');
   btn.setAttribute('aria-expanded', open);
   state.open[open ? 'add' : 'delete'](card.dataset.name);

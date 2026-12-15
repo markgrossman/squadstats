@@ -340,7 +340,6 @@ export function render(el, ctx) {
         ${p.level != null ? `<span class="badge">Level ${esc(p.level)}</span>` : ''}</div>
         <button class="pf-share" type="button">Share profile</button></div>
       ${seasonHtml}${lifeHtml}
-      <div class="pf-chips" aria-label="Other players">${others.map(link).join('')}</div>
     </div>
     ${milestonesHtml(life)}
     <div class="viz pf-sec"><h2>Streaks</h2>${streakBlock}</div>
