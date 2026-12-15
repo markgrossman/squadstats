@@ -1,0 +1,24 @@
+.ln-head { display:flex; align-items:center; gap:8px; margin-bottom:12px; }
+.ln-title { flex:1; min-width:0; text-align:center; }
+.ln-title h2 { margin:0; font:800 1.6rem/1 var(--display); letter-spacing:.02em; }
+.ln-title span { display:block; margin-top:2px; font:700 .8rem var(--display); text-transform:uppercase; letter-spacing:.06em; opacity:.65; }
+.ln-arrow { flex:none; width:44px; height:44px; border:0; border-radius:50%; background:var(--ink); color:var(--white); font:700 1.5rem/1 system-ui,sans-serif; cursor:pointer; }
+.ln-arrow:disabled { background:rgba(0,0,0,.1); color:rgba(0,0,0,.35); cursor:default; }
+.ln-arrow:focus-visible, .ln-share:focus-visible { outline:3px solid var(--purple); outline-offset:2px; }
+.ln-totals { margin-bottom:8px; }
+.ln-note { margin:0 0 10px; font-size:.78rem; opacity:.65; }
+.ln-rank { display:inline-block; margin:0 0 10px; padding:3px 12px; border-radius:999px; background:var(--yellow); font:800 .85rem var(--display); text-transform:uppercase; letter-spacing:.05em; }
+.ln-players { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+.ln-players li { display:flex; align-items:center; gap:10px; padding:10px 12px; border-radius:16px; background:rgba(0,0,0,.05); }
+.ln-players li > div { flex:1; min-width:0; }
+.ln-players b { display:block; font:800 1.15rem/1.05 var(--display); text-transform:uppercase; overflow-wrap:anywhere; }
+.ln-players span { font:700 .8rem var(--display); text-transform:uppercase; letter-spacing:.04em; opacity:.7; }
+.ln-hl { flex:none; max-width:46%; background:var(--ink); color:var(--white); font-style:normal; text-align:center; line-height:1.25; padding:3px 10px; }
+.ln-foot { display:flex; align-items:center; gap:12px; margin-top:12px; }
+.ln-share { background:var(--ink); color:var(--white); min-height:44px; padding:0 22px; }
+.ln-status { font:700 .85rem var(--display); text-transform:uppercase; letter-spacing:.04em; opacity:.75; }
+@media (max-width:480px) {
+  .ln-players li { flex-wrap:wrap; }
+  .ln-players li > div { flex:1 1 calc(100% - 24px); }
+  .ln-hl { max-width:none; margin-left:20px; }
+}
