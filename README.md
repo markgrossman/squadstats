@@ -1,6 +1,6 @@
 # Squad Stats
 
-Static Fortnite stats page. A GitHub Action fetches stats from fortnite-api.com and commits `data/stats.json` and `data/history.json`; `index.html` just reads those files.
+Static Fortnite stats page. A GitHub Action fetches stats from fortnite-api.com and commits `data/stats.json` and `data/history.json`; the page just reads those files.
 
 ## Setup
 1. Push this repo to GitHub.
@@ -28,8 +28,23 @@ Body: {"ref":"main"}
 
 `stats.json` carries two timestamps: `updatedAt` (numbers last changed) and `checkedAt` (last successful check, refreshed at most every 30 minutes to avoid commit spam). The page shows both.
 
+## How the page is put together
+There is no build step: `index.html` loads `site/app.mjs`, which loads everything else.
+
+- `site/core/` holds shared code: stats, dates, colors, links, tooltips.
+- `site/features/` holds one module per card. `registry.mjs` lists which cards each tab shows and describes what a card module exports. A card marked `stub` isn't built yet and stays hidden, and so does a tab with nothing but stubs.
+- `data/archive/index.json` lists finished seasons. `new-season.mjs` keeps it up to date.
+- `scripts/after-update.mjs` runs after each stats update, for extras that must not hold up the stats commit.
+
 ## Local test
 ```
 FORTNITE_API_KEY=your-key node scripts/fetch-stats.mjs
 python3 -m http.server
+```
+
+## Tests
+Both run on every pull request, which also saves screenshots you can download from the run's summary page.
+```
+node --test
+node scripts/check-page.mjs /tmp/screenshots   # opens every tab in Chrome
 ```

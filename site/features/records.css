@@ -1,0 +1,9 @@
+.rec { display:flex; align-items:center; gap:14px; padding:9px 0; }
+.rec + .rec { border-top:1px solid rgba(0,0,0,.1); }
+.rec-v { flex:none; min-width:64px; font:800 2.2rem/.9 var(--display); font-variant-numeric:tabular-nums; }
+.rec-l { min-width:0; }
+.rec-l b { display:block; font:800 1.05rem/1.1 var(--display); text-transform:uppercase; }
+.rec-l span { display:flex; flex-wrap:wrap; align-items:center; gap:2px 6px; margin-top:2px; font:700 .85rem var(--display); text-transform:uppercase; letter-spacing:.04em; opacity:.75; }
+.badge.live { background:var(--ink); color:var(--white); font-size:.65rem; padding:0 8px; }
+.rolls { display:flex; flex-wrap:wrap; gap:6px; }
+.rolls .badge { display:inline-flex; align-items:center; gap:6px; background:rgba(0,0,0,.08); padding:3px 11px; font-size:.75rem; }

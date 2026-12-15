@@ -28,6 +28,9 @@ await write(`${dir}/season.json`, season);
 await write(`${dir}/goals.json`, goals);
 await write(`${dir}/stats.json`, stats);
 await write(`${dir}/history.json`, history, 1);
+// The page can't list folders, so it finds archived seasons through this file.
+const index = await read('data/archive/index.json').catch(() => []);
+await writeFile('data/archive/index.json', JSON.stringify([...index, `${season.start}_${season.end}`]) + '\n');
 
 // Remember where each player's season totals stood, so they count from zero even
 // if the stats API hasn't rolled over to the new season yet.
