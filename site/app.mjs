@@ -25,7 +25,7 @@ const isBuilt = (name) => !!features.get(name) && !features.get(name).stub;
 
 function setUp() {
   // Goals existed before Home did, so they don't make it appear by themselves.
-  tabs = TABS.filter((t) => t.id === 'board' || t.features.some((f) => f !== 'goals' && isBuilt(f)));
+  tabs = TABS.filter((t) => !t.hidden).filter((t) => t.id === 'board' || t.features.some((f) => f !== 'goals' && isBuilt(f)));
   const hasHome = tabs.some((t) => t.id === 'home');
   tabs = tabs.map((t) => (t.id === 'board' && hasHome ? { ...t, features: t.features.filter((f) => f !== 'goals') } : t));
   const root = document.getElementById('cards');

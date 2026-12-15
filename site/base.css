@@ -18,6 +18,8 @@ h1 { margin:0; font:800 3.4rem/.9 var(--display); text-transform:uppercase; lett
 .seg { display:flex; background:var(--white); border-radius:999px; padding:4px; gap:4px; }
 .seg button { flex:1; background:none; border:0; border-radius:999px; color:var(--ink); min-height:42px; padding:0 10px; font:700 1rem var(--display); text-transform:uppercase; letter-spacing:.03em; cursor:pointer; }
 .seg button.on { background:var(--ink); color:var(--white); }
+/* Tabs are sized by their names, so a long one stays on one line. */
+#view button { flex:1 1 auto; white-space:nowrap; padding:0 6px; font-size:clamp(.8rem, 4.2vw, 1rem); }
 .sortrow { display:flex; align-items:center; gap:8px; overflow-x:auto; scrollbar-width:none; margin:0 -16px; padding:0 16px; }
 .sortrow::-webkit-scrollbar { display:none; }
 .sortrow span { flex:none; font:700 .95rem var(--display); text-transform:uppercase; letter-spacing:.05em; }

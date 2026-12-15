@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mapPosition, namedPlaces, pickPlace, parseVetoes, loadVetoes, saveVetoes, parseMap, STORAGE_KEY } from '../site/features/drop.mjs';
+import { mapPosition, namedPlaces, pickPlace, parseMap } from '../site/features/drop.mjs';
 
 const places = ['a', 'b', 'c', 'd', 'e'].map((x) => ({ id: 'Athena.Location.POI.Generic.' + x, name: x.toUpperCase(), location: null }));
 const ids = (...xs) => xs.map((x) => 'Athena.Location.POI.Generic.' + x);
@@ -43,44 +43,22 @@ test('namedPlaces keeps only named POIs', () => {
   assert.deepEqual(namedPlaces(undefined), []);
 });
 
-test('pickPlace avoids vetoed places and the last 3 picks', () => {
+test('pickPlace avoids the last 3 picks', () => {
   for (let i = 0; i < 50; i++) {
-    const p = pickPlace(places, new Set(ids('a')), ids('b', 'c', 'd'), Math.random);
-    assert.equal(p.id, ids('e')[0]);
+    const p = pickPlace(places, ids('b', 'c', 'd'), Math.random);
+    assert.ok(['A', 'E'].includes(p.name));
   }
 });
 
 test('pickPlace uses the random source', () => {
-  assert.equal(pickPlace(places, new Set(), [], () => 0).name, 'A');
-  assert.equal(pickPlace(places, new Set(), [], () => 0.999999).name, 'E');
+  assert.equal(pickPlace(places, [], () => 0).name, 'A');
+  assert.equal(pickPlace(places, [], () => 0.999999).name, 'E');
 });
 
-test('pickPlace relaxes the repeat rule when nearly everything is vetoed', () => {
-  const p = pickPlace(places, new Set(ids('a', 'b', 'c', 'd')), ids('x', 'y', 'e'), () => 0);
-  assert.equal(p.name, 'E');
-  // two left, recent covers both: still picks the older one first
-  const q = pickPlace(places, new Set(ids('a', 'b', 'c')), ids('d', 'e'), () => 0);
-  assert.equal(q.name, 'D');
-});
-
-test('pickPlace returns null when everything is vetoed or there are no places', () => {
-  assert.equal(pickPlace(places, new Set(ids('a', 'b', 'c', 'd', 'e')), [], Math.random), null);
-  assert.equal(pickPlace([], new Set(), [], Math.random), null);
-});
-
-test('saved vetoes survive junk and missing storage', () => {
-  assert.deepEqual(parseVetoes('["a","a",3,null]'), ['a']);
-  assert.deepEqual(parseVetoes('{"a":1}'), []);
-  assert.deepEqual(parseVetoes('not json'), []);
-  assert.deepEqual(parseVetoes(null), []);
-  assert.equal(loadVetoes(undefined).size, 0);
-  assert.equal(loadVetoes({ getItem() { throw new Error('denied'); } }).size, 0);
-  const mem = new Map();
-  const store = { getItem: (k) => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, v) };
-  assert.equal(saveVetoes(store, new Set(['x', 'y'])), true);
-  assert.deepEqual([...loadVetoes(store)], ['x', 'y']);
-  assert.equal(mem.has(STORAGE_KEY), true);
-  assert.equal(saveVetoes({ setItem() { throw new Error('full'); } }, new Set(['x'])), false);
+test('pickPlace relaxes the repeat rule when there are very few places', () => {
+  // recent covers both: picks the older one first
+  assert.equal(pickPlace(places.slice(3), ids('d', 'e'), () => 0).name, 'D');
+  assert.equal(pickPlace([], [], Math.random), null);
 });
 
 test('parseMap checks the response shape', () => {
