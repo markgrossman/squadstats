@@ -14,6 +14,10 @@ export function figures(g) {
   };
 }
 
+// Anyone with lifetime numbers. A player whose last fetch failed keeps their last known
+// stats (plus an `error`), so they stay in the list.
+export const comparablePlayers = (players) => (players ?? []).filter((p) => p.lifetime?.overall);
+
 // Two players picked by a link's "A,B", matched without regard to case. Unknown or
 // repeated names are dropped. Returns the names as spelled in `names`, or [] where missing.
 export function parsePair(param, names) {
@@ -67,7 +71,7 @@ function block(title, fa, fb) {
 let refocus = null;
 
 export function render(el, ctx) {
-  const players = (ctx.data?.players ?? []).filter((p) => !p.error && p.lifetime?.overall);
+  const players = comparablePlayers(ctx.data?.players);
   if (players.length < 2) return false;
   const names = players.map((p) => p.name);
   const pair = choosePair(parsePair(ctx.params?.get('h2h'), names),
