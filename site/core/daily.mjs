@@ -1,10 +1,21 @@
 import { DAY, TREND_DAYS } from './constants.mjs';
 import { state } from './state.mjs';
+import { nightOf } from '../../lib/matches.mjs';
 
-// Which day a moment counts towards, as YYYY-MM-DD. Everything daily goes through this.
-export const dayKey = (t) => new Date(t).toLocaleDateString('en-CA');
+// Which squad night a moment counts towards, as YYYY-MM-DD: 6am to 6am Pacific, the
+// same in every browser timezone. Everything daily goes through this.
+export const dayKey = (t) => nightOf(t);
 
-export const dayLabel = (k) => new Date(k + 'T00:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+// A night's date as "Dec 13". Keys are plain dates, so format them in UTC and no
+// browser timezone can move them to another day.
+export const dayLabel = (k) => new Date(k + 'T00:00:00Z').toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' });
+
+// The night `n` nights before night `k`. Plain date arithmetic, so it ignores clock changes.
+export const nightBefore = (k, n = 1) => new Date(Date.parse(k + 'T00:00:00Z') - n * DAY).toISOString().slice(0, 10);
+
+// The last `count` nights ending with the one `now` falls in, oldest first.
+export const recentNights = (count, now = Date.now()) =>
+  Array.from({ length: count }, (_, i) => nightBefore(dayKey(now), count - 1 - i));
 
 export const dayNum = (k) => Date.parse(k + 'T00:00:00Z') / DAY;
 
