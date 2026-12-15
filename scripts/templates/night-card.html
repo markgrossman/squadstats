@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; }
+body { background: #b8cfc3; color: #161616; font-family: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif; padding: 44px 56px 36px; display: flex; flex-direction: column; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
+.kicker { font-weight: 700; font-size: 30px; letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+h1 { font-weight: 800; font-size: 96px; line-height: .92; text-transform: uppercase; letter-spacing: -.01em; }
+.tiles { display: flex; gap: 14px; flex: none; }
+.tile { background: #fff; border-radius: 22px; padding: 12px 24px 10px; text-align: center; min-width: 150px; }
+.tile b { display: block; font-weight: 800; font-size: 64px; line-height: 1; font-variant-numeric: tabular-nums; }
+.tile small { font-weight: 700; font-size: 22px; letter-spacing: .06em; text-transform: uppercase; opacity: .75; }
+.rows { flex: 1; display: grid; gap: 12px; margin: 26px 0 18px; min-height: 0; grid-template-columns: 1fr; grid-auto-rows: 1fr; }
+.rows.two { grid-template-columns: 1fr 1fr; }
+.row { border-radius: 26px; padding: 0 26px; display: flex; align-items: center; gap: 16px; min-width: 0; color: #161616; }
+.row.light { color: #fff; }
+.row .name { flex: 1; min-width: 0; font-weight: 800; font-size: 44px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.row .stat { flex: none; text-align: center; min-width: 74px; }
+.row .stat b { display: block; font-weight: 800; font-size: 40px; line-height: 1; font-variant-numeric: tabular-nums; }
+.row .stat small { font-weight: 700; font-size: 18px; letter-spacing: .06em; text-transform: uppercase; opacity: .75; }
+.rows.two .row { padding: 0 20px; gap: 10px; }
+.rows.two .name { font-size: 34px; }
+.rows.two .stat { min-width: 56px; }
+.rows.two .stat b { font-size: 34px; }
+.rows.two .stat small { font-size: 15px; }
+.row.more { justify-content: center; background: rgba(255,255,255,.55); font-weight: 800; font-size: 38px; text-transform: uppercase; }
+.foot { display: flex; justify-content: space-between; font-weight: 700; font-size: 26px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
+</style>
+</head>
+<body>
+<div class="top">
+  <div><div class="kicker">Squad night</div><h1>{{DATE}}</h1></div>
+  <div class="tiles">{{TILES}}</div>
+</div>
+<div class="rows{{ROWS_CLASS}}">{{ROWS}}</div>
+<div class="foot"><span>squadstats.net</span><span>{{NOTE}}</span></div>
+</body>
+</html>
