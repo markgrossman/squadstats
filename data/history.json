@@ -503,6 +503,34 @@
      "deaths": 344
     }
    }
+  },
+  {
+   "t": "2026-12-16T05:00:20.627Z",
+   "matches": 1275,
+   "wins": 330,
+   "kills": 4083,
+   "deaths": 945,
+   "minutesPlayed": 14446,
+   "modes": {
+    "solo": {
+     "matches": 375,
+     "wins": 48,
+     "kills": 1854,
+     "deaths": 327
+    },
+    "duo": {
+     "matches": 264,
+     "wins": 63,
+     "kills": 598,
+     "deaths": 201
+    },
+    "squad": {
+     "matches": 505,
+     "wins": 161,
+     "kills": 981,
+     "deaths": 344
+    }
+   }
   }
  ],
  "Kaiser2007": [
@@ -1674,6 +1702,34 @@
      "matches": 4489,
      "wins": 228,
      "kills": 6290,
+     "deaths": 4261
+    },
+    "squad": {
+     "matches": 8924,
+     "wins": 1171,
+     "kills": 17639,
+     "deaths": 7753
+    }
+   }
+  },
+  {
+   "t": "2026-12-16T05:00:22.910Z",
+   "matches": 16385,
+   "wins": 1581,
+   "kills": 33390,
+   "deaths": 14804,
+   "minutesPlayed": 168445,
+   "modes": {
+    "solo": {
+     "matches": 917,
+     "wins": 17,
+     "kills": 955,
+     "deaths": 900
+    },
+    "duo": {
+     "matches": 4490,
+     "wins": 229,
+     "kills": 6297,
      "deaths": 4261
     },
     "squad": {
