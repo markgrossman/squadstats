@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T06:10:28.351Z",
-  "checkedAt": "2026-12-22T06:10:28.351Z",
+  "updatedAt": "2026-12-22T06:20:25.632Z",
+  "checkedAt": "2026-12-22T06:20:25.632Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -10,13 +10,13 @@
       "lifetime": {
         "overall": {
           "wins": 333,
-          "kills": 4109,
-          "deaths": 957,
-          "matches": 1290,
-          "kd": 4.294,
-          "winRate": 25.814,
-          "minutesPlayed": 14628,
-          "score": 514760
+          "kills": 4111,
+          "deaths": 958,
+          "matches": 1291,
+          "kd": 4.291,
+          "winRate": 25.794,
+          "minutesPlayed": 14640,
+          "score": 515093
         },
         "solo": {
           "wins": 48,
@@ -40,25 +40,25 @@
         },
         "squad": {
           "wins": 163,
-          "kills": 999,
-          "deaths": 354,
-          "matches": 517,
-          "kd": 2.822,
-          "winRate": 31.528,
-          "minutesPlayed": 6776,
-          "score": 217724
+          "kills": 1001,
+          "deaths": 355,
+          "matches": 518,
+          "kd": 2.82,
+          "winRate": 31.467,
+          "minutesPlayed": 6788,
+          "score": 218057
         }
       },
       "season": {
         "overall": {
           "wins": 7,
-          "kills": 80,
-          "deaths": 27,
-          "matches": 34,
-          "kd": 2.963,
-          "winRate": 20.588,
-          "minutesPlayed": 404,
-          "score": 12281
+          "kills": 82,
+          "deaths": 28,
+          "matches": 35,
+          "kd": 2.929,
+          "winRate": 20,
+          "minutesPlayed": 416,
+          "score": 12614
         },
         "solo": {
           "wins": 1,
@@ -82,13 +82,13 @@
         },
         "squad": {
           "wins": 4,
-          "kills": 28,
-          "deaths": 14,
-          "matches": 18,
+          "kills": 30,
+          "deaths": 15,
+          "matches": 19,
           "kd": 2,
-          "winRate": 22.222,
-          "minutesPlayed": 218,
-          "score": 6166
+          "winRate": 21.053,
+          "minutesPlayed": 230,
+          "score": 6499
         }
       }
     },
