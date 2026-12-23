@@ -1119,6 +1119,34 @@
      "deaths": 358
     }
    }
+  },
+  {
+   "t": "2026-12-23T05:30:15.618Z",
+   "matches": 1297,
+   "wins": 335,
+   "kills": 4124,
+   "deaths": 962,
+   "minutesPlayed": 14718,
+   "modes": {
+    "solo": {
+     "matches": 376,
+     "wins": 48,
+     "kills": 1858,
+     "deaths": 328
+    },
+    "duo": {
+     "matches": 267,
+     "wins": 64,
+     "kills": 606,
+     "deaths": 203
+    },
+    "squad": {
+     "matches": 523,
+     "wins": 165,
+     "kills": 1010,
+     "deaths": 358
+    }
+   }
   }
  ],
  "Kaiser2007": [
@@ -2409,6 +2437,34 @@
      "deaths": 7302
     }
    }
+  },
+  {
+   "t": "2026-12-23T05:30:19.685Z",
+   "matches": 15623,
+   "wins": 1641,
+   "kills": 30674,
+   "deaths": 13982,
+   "minutesPlayed": 137904,
+   "modes": {
+    "solo": {
+     "matches": 1299,
+     "wins": 37,
+     "kills": 1769,
+     "deaths": 1262
+    },
+    "duo": {
+     "matches": 4433,
+     "wins": 238,
+     "kills": 6610,
+     "deaths": 4195
+    },
+    "squad": {
+     "matches": 8397,
+     "wins": 1095,
+     "kills": 18260,
+     "deaths": 7302
+    }
+   }
   }
  ],
  "Chopstix_02": [
@@ -3363,6 +3419,34 @@
      "deaths": 7761
     }
    }
+  },
+  {
+   "t": "2026-12-23T05:30:17.681Z",
+   "matches": 16398,
+   "wins": 1586,
+   "kills": 33426,
+   "deaths": 14812,
+   "minutesPlayed": 168613,
+   "modes": {
+    "solo": {
+     "matches": 917,
+     "wins": 17,
+     "kills": 955,
+     "deaths": 900
+    },
+    "duo": {
+     "matches": 4491,
+     "wins": 230,
+     "kills": 6303,
+     "deaths": 4261
+    },
+    "squad": {
+     "matches": 8936,
+     "wins": 1175,
+     "kills": 17669,
+     "deaths": 7761
+    }
+   }
   }
  ],
  "SirChawlz": [
@@ -3840,6 +3924,34 @@
      "matches": 3978,
      "wins": 317,
      "kills": 4542,
+     "deaths": 3661
+    }
+   }
+  },
+  {
+   "t": "2026-12-23T05:30:23.538Z",
+   "matches": 7684,
+   "wins": 515,
+   "kills": 9797,
+   "deaths": 7169,
+   "minutesPlayed": 44710,
+   "modes": {
+    "solo": {
+     "matches": 1296,
+     "wins": 23,
+     "kills": 1761,
+     "deaths": 1273
+    },
+    "duo": {
+     "matches": 1879,
+     "wins": 97,
+     "kills": 2522,
+     "deaths": 1782
+    },
+    "squad": {
+     "matches": 3979,
+     "wins": 318,
+     "kills": 4545,
      "deaths": 3661
     }
    }
