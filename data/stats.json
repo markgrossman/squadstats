@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T06:50:22.975Z",
-  "checkedAt": "2026-12-28T00:10:24.068Z",
+  "updatedAt": "2026-12-28T00:30:25.191Z",
+  "checkedAt": "2026-12-28T00:30:25.191Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -180,23 +180,23 @@
       "lifetime": {
         "overall": {
           "wins": 1644,
-          "kills": 30705,
-          "deaths": 13992,
-          "matches": 15636,
-          "kd": 2.194,
+          "kills": 30708,
+          "deaths": 13993,
+          "matches": 15637,
+          "kd": 2.195,
           "winRate": 10.514,
-          "minutesPlayed": 138080,
-          "score": 3586056
+          "minutesPlayed": 138091,
+          "score": 3586420
         },
         "solo": {
           "wins": 37,
-          "kills": 1769,
-          "deaths": 1262,
-          "matches": 1299,
-          "kd": 1.402,
-          "winRate": 2.848,
-          "minutesPlayed": 8280,
-          "score": 215322
+          "kills": 1772,
+          "deaths": 1263,
+          "matches": 1300,
+          "kd": 1.403,
+          "winRate": 2.846,
+          "minutesPlayed": 8291,
+          "score": 215686
         },
         "duo": {
           "wins": 238,
@@ -222,23 +222,23 @@
       "season": {
         "overall": {
           "wins": 12,
-          "kills": 198,
-          "deaths": 56,
-          "matches": 68,
-          "kd": 3.536,
-          "winRate": 17.647,
-          "minutesPlayed": 799,
-          "score": 23786
+          "kills": 201,
+          "deaths": 57,
+          "matches": 69,
+          "kd": 3.526,
+          "winRate": 17.391,
+          "minutesPlayed": 810,
+          "score": 24150
         },
         "solo": {
           "wins": 0,
-          "kills": 21,
-          "deaths": 6,
-          "matches": 6,
-          "kd": 3.5,
+          "kills": 24,
+          "deaths": 7,
+          "matches": 7,
+          "kd": 3.429,
           "winRate": 0,
-          "minutesPlayed": 50,
-          "score": 1660
+          "minutesPlayed": 61,
+          "score": 2024
         },
         "duo": {
           "wins": 3,
