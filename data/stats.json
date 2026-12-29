@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T06:00:44.010Z",
-  "checkedAt": "2026-12-29T11:40:24.221Z",
+  "updatedAt": "2026-12-29T12:20:18.433Z",
+  "checkedAt": "2026-12-29T12:20:18.433Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -90,7 +90,8 @@
           "minutesPlayed": 441,
           "score": 12705
         }
-      }
+      },
+      "error": "521 <none>"
     },
     {
       "name": "Chopstix_02",
@@ -170,7 +171,8 @@
           "minutesPlayed": 368,
           "score": 10980
         }
-      }
+      },
+      "error": "521 <none>"
     },
     {
       "name": "Kaiser2007",
@@ -260,7 +262,8 @@
           "minutesPlayed": 462,
           "score": 13504
         }
-      }
+      },
+      "error": "521 <none>"
     },
     {
       "name": "SirChawlz",
@@ -330,7 +333,8 @@
           "minutesPlayed": 27,
           "score": 818
         }
-      }
+      },
+      "error": "521 <none>"
     },
     {
       "name": "CoolStoryDawg",
@@ -410,7 +414,8 @@
           "minutesPlayed": 254,
           "score": 7419
         }
-      }
+      },
+      "error": "521 <none>"
     }
   ]
 }
