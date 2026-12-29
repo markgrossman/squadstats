@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T12:20:18.433Z",
-  "checkedAt": "2026-12-29T12:20:18.433Z",
+  "updatedAt": "2026-12-29T12:30:15.274Z",
+  "checkedAt": "2026-12-29T12:30:15.274Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -91,7 +91,7 @@
           "score": 12705
         }
       },
-      "error": "521 <none>"
+      "error": "403 Forbidden"
     },
     {
       "name": "Chopstix_02",
@@ -172,7 +172,7 @@
           "score": 10980
         }
       },
-      "error": "521 <none>"
+      "error": "403 Forbidden"
     },
     {
       "name": "Kaiser2007",
@@ -263,7 +263,7 @@
           "score": 13504
         }
       },
-      "error": "521 <none>"
+      "error": "403 Forbidden"
     },
     {
       "name": "SirChawlz",
@@ -334,7 +334,7 @@
           "score": 818
         }
       },
-      "error": "521 <none>"
+      "error": "403 Forbidden"
     },
     {
       "name": "CoolStoryDawg",
@@ -415,7 +415,7 @@
           "score": 7419
         }
       },
-      "error": "521 <none>"
+      "error": "403 Forbidden"
     }
   ]
 }
