@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T18:10:59.215Z",
-  "checkedAt": "2026-12-30T18:10:59.215Z",
+  "updatedAt": "2026-12-30T18:20:26.056Z",
+  "checkedAt": "2026-12-30T18:20:26.056Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -410,8 +410,7 @@
           "minutesPlayed": 254,
           "score": 7419
         }
-      },
-      "error": "500 failed to fetch the requested stats (0)"
+      }
     }
   ]
 }
