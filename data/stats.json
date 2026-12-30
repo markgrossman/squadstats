@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T05:30:26.686Z",
-  "checkedAt": "2026-12-30T05:30:26.686Z",
+  "updatedAt": "2026-12-30T05:50:24.674Z",
+  "checkedAt": "2026-12-30T05:50:24.674Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -10,23 +10,23 @@
       "lifetime": {
         "overall": {
           "wins": 338,
-          "kills": 4166,
-          "deaths": 975,
-          "matches": 1313,
+          "kills": 4170,
+          "deaths": 976,
+          "matches": 1314,
           "kd": 4.273,
-          "winRate": 25.743,
-          "minutesPlayed": 14918,
-          "score": 523561
+          "winRate": 25.723,
+          "minutesPlayed": 14927,
+          "score": 523840
         },
         "solo": {
           "wins": 48,
-          "kills": 1885,
-          "deaths": 334,
-          "matches": 382,
-          "kd": 5.644,
-          "winRate": 12.565,
-          "minutesPlayed": 3963,
-          "score": 139600
+          "kills": 1889,
+          "deaths": 335,
+          "matches": 383,
+          "kd": 5.639,
+          "winRate": 12.533,
+          "minutesPlayed": 3972,
+          "score": 139879
         },
         "duo": {
           "wins": 64,
@@ -52,23 +52,23 @@
       "season": {
         "overall": {
           "wins": 12,
-          "kills": 137,
-          "deaths": 45,
-          "matches": 57,
-          "kd": 3.044,
-          "winRate": 21.053,
-          "minutesPlayed": 694,
-          "score": 21082
+          "kills": 141,
+          "deaths": 46,
+          "matches": 58,
+          "kd": 3.065,
+          "winRate": 20.69,
+          "minutesPlayed": 703,
+          "score": 21361
         },
         "solo": {
           "wins": 1,
-          "kills": 63,
-          "deaths": 11,
-          "matches": 12,
-          "kd": 5.727,
-          "winRate": 8.333,
-          "minutesPlayed": 124,
-          "score": 4353
+          "kills": 67,
+          "deaths": 12,
+          "matches": 13,
+          "kd": 5.583,
+          "winRate": 7.692,
+          "minutesPlayed": 133,
+          "score": 4632
         },
         "duo": {
           "wins": 2,
