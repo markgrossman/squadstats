@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T04:11:15.314Z",
-  "checkedAt": "2026-12-31T04:11:15.314Z",
+  "updatedAt": "2026-12-31T04:20:25.764Z",
+  "checkedAt": "2026-12-31T04:20:25.764Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -170,8 +170,7 @@
           "minutesPlayed": 368,
           "score": 10980
         }
-      },
-      "error": "500 failed to fetch the requested stats (0)"
+      }
     },
     {
       "name": "Kaiser2007",
@@ -261,8 +260,7 @@
           "minutesPlayed": 462,
           "score": 13504
         }
-      },
-      "error": "500 failed to fetch account info (0)"
+      }
     },
     {
       "name": "SirChawlz",
