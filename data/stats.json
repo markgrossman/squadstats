@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T06:00:45.848Z",
-  "checkedAt": "2026-12-31T06:00:45.848Z",
+  "updatedAt": "2026-12-31T06:10:24.829Z",
+  "checkedAt": "2026-12-31T06:10:24.829Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -10,23 +10,23 @@
       "lifetime": {
         "overall": {
           "wins": 339,
-          "kills": 4184,
-          "deaths": 978,
-          "matches": 1317,
-          "kd": 4.278,
-          "winRate": 25.74,
-          "minutesPlayed": 14966,
-          "score": 525260
+          "kills": 4190,
+          "deaths": 979,
+          "matches": 1318,
+          "kd": 4.28,
+          "winRate": 25.721,
+          "minutesPlayed": 14976,
+          "score": 525680
         },
         "solo": {
           "wins": 49,
-          "kills": 1903,
-          "deaths": 337,
-          "matches": 386,
-          "kd": 5.647,
-          "winRate": 12.694,
-          "minutesPlayed": 4011,
-          "score": 141299
+          "kills": 1909,
+          "deaths": 338,
+          "matches": 387,
+          "kd": 5.648,
+          "winRate": 12.661,
+          "minutesPlayed": 4021,
+          "score": 141719
         },
         "duo": {
           "wins": 64,
@@ -52,23 +52,23 @@
       "season": {
         "overall": {
           "wins": 13,
-          "kills": 155,
-          "deaths": 48,
-          "matches": 61,
-          "kd": 3.229,
-          "winRate": 21.311,
-          "minutesPlayed": 742,
-          "score": 22781
+          "kills": 161,
+          "deaths": 49,
+          "matches": 62,
+          "kd": 3.286,
+          "winRate": 20.968,
+          "minutesPlayed": 752,
+          "score": 23201
         },
         "solo": {
           "wins": 2,
-          "kills": 81,
-          "deaths": 14,
-          "matches": 16,
-          "kd": 5.786,
-          "winRate": 12.5,
-          "minutesPlayed": 172,
-          "score": 6052
+          "kills": 87,
+          "deaths": 15,
+          "matches": 17,
+          "kd": 5.8,
+          "winRate": 11.765,
+          "minutesPlayed": 182,
+          "score": 6472
         },
         "duo": {
           "wins": 2,

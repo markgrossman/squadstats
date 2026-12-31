@@ -1651,6 +1651,34 @@
      "deaths": 365
     }
    }
+  },
+  {
+   "t": "2026-12-31T06:10:16.676Z",
+   "matches": 1318,
+   "wins": 339,
+   "kills": 4190,
+   "deaths": 979,
+   "minutesPlayed": 14976,
+   "modes": {
+    "solo": {
+     "matches": 387,
+     "wins": 49,
+     "kills": 1909,
+     "deaths": 338
+    },
+    "duo": {
+     "matches": 267,
+     "wins": 64,
+     "kills": 606,
+     "deaths": 203
+    },
+    "squad": {
+     "matches": 533,
+     "wins": 168,
+     "kills": 1025,
+     "deaths": 365
+    }
+   }
   }
  ],
  "Kaiser2007": [
