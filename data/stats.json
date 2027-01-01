@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T06:20:46.118Z",
-  "checkedAt": "2027-01-01T06:20:46.118Z",
+  "updatedAt": "2027-01-01T06:30:22.300Z",
+  "checkedAt": "2027-01-01T06:30:22.300Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -90,8 +90,7 @@
           "minutesPlayed": 441,
           "score": 12705
         }
-      },
-      "error": "500 failed to fetch account info (0)"
+      }
     },
     {
       "name": "Chopstix_02",
