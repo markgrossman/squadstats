@@ -3501,6 +3501,34 @@
      "deaths": 7312
     }
    }
+  },
+  {
+   "t": "2027-01-01T22:50:16.841Z",
+   "matches": 15642,
+   "wins": 1644,
+   "kills": 30726,
+   "deaths": 13998,
+   "minutesPlayed": 138150,
+   "modes": {
+    "solo": {
+     "matches": 1300,
+     "wins": 37,
+     "kills": 1772,
+     "deaths": 1263
+    },
+    "duo": {
+     "matches": 4437,
+     "wins": 238,
+     "kills": 6620,
+     "deaths": 4199
+    },
+    "squad": {
+     "matches": 8411,
+     "wins": 1098,
+     "kills": 18299,
+     "deaths": 7313
+    }
+   }
   }
  ],
  "Chopstix_02": [
@@ -4791,6 +4819,34 @@
      "deaths": 7770
     }
    }
+  },
+  {
+   "t": "2027-01-01T22:50:14.698Z",
+   "matches": 16411,
+   "wins": 1589,
+   "kills": 33463,
+   "deaths": 14822,
+   "minutesPlayed": 168793,
+   "modes": {
+    "solo": {
+     "matches": 917,
+     "wins": 17,
+     "kills": 955,
+     "deaths": 900
+    },
+    "duo": {
+     "matches": 4491,
+     "wins": 230,
+     "kills": 6303,
+     "deaths": 4261
+    },
+    "squad": {
+     "matches": 8949,
+     "wins": 1178,
+     "kills": 17706,
+     "deaths": 7771
+    }
+   }
   }
  ],
  "SirChawlz": [
@@ -5745,6 +5801,34 @@
      "wins": 321,
      "kills": 4566,
      "deaths": 3671
+    }
+   }
+  },
+  {
+   "t": "2027-01-01T22:50:20.809Z",
+   "matches": 7702,
+   "wins": 518,
+   "kills": 9823,
+   "deaths": 7184,
+   "minutesPlayed": 44936,
+   "modes": {
+    "solo": {
+     "matches": 1296,
+     "wins": 23,
+     "kills": 1761,
+     "deaths": 1273
+    },
+    "duo": {
+     "matches": 1883,
+     "wins": 97,
+     "kills": 2526,
+     "deaths": 1786
+    },
+    "squad": {
+     "matches": 3993,
+     "wins": 321,
+     "kills": 4567,
+     "deaths": 3672
     }
    }
   }
