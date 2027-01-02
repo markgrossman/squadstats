@@ -1847,6 +1847,34 @@
      "deaths": 369
     }
    }
+  },
+  {
+   "t": "2027-01-02T07:00:33.974Z",
+   "matches": 1326,
+   "wins": 341,
+   "kills": 4211,
+   "deaths": 985,
+   "minutesPlayed": 15084,
+   "modes": {
+    "solo": {
+     "matches": 388,
+     "wins": 49,
+     "kills": 1919,
+     "deaths": 339
+    },
+    "duo": {
+     "matches": 267,
+     "wins": 64,
+     "kills": 606,
+     "deaths": 203
+    },
+    "squad": {
+     "matches": 540,
+     "wins": 170,
+     "kills": 1036,
+     "deaths": 370
+    }
+   }
   }
  ],
  "Kaiser2007": [
@@ -3809,6 +3837,34 @@
      "deaths": 7317
     }
    }
+  },
+  {
+   "t": "2027-01-02T07:00:38.712Z",
+   "matches": 15649,
+   "wins": 1646,
+   "kills": 30763,
+   "deaths": 14003,
+   "minutesPlayed": 138250,
+   "modes": {
+    "solo": {
+     "matches": 1300,
+     "wins": 37,
+     "kills": 1772,
+     "deaths": 1263
+    },
+    "duo": {
+     "matches": 4437,
+     "wins": 238,
+     "kills": 6620,
+     "deaths": 4199
+    },
+    "squad": {
+     "matches": 8418,
+     "wins": 1100,
+     "kills": 18336,
+     "deaths": 7318
+    }
+   }
   }
  ],
  "Chopstix_02": [
@@ -5265,6 +5321,34 @@
      "wins": 1180,
      "kills": 17729,
      "deaths": 7775
+    }
+   }
+  },
+  {
+   "t": "2027-01-02T07:00:36.239Z",
+   "matches": 16418,
+   "wins": 1591,
+   "kills": 33490,
+   "deaths": 14827,
+   "minutesPlayed": 168890,
+   "modes": {
+    "solo": {
+     "matches": 917,
+     "wins": 17,
+     "kills": 955,
+     "deaths": 900
+    },
+    "duo": {
+     "matches": 4491,
+     "wins": 230,
+     "kills": 6303,
+     "deaths": 4261
+    },
+    "squad": {
+     "matches": 8956,
+     "wins": 1180,
+     "kills": 17733,
+     "deaths": 7776
     }
    }
   }
