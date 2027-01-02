@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T00:50:23.285Z",
-  "checkedAt": "2027-01-02T05:30:20.407Z",
+  "updatedAt": "2027-01-02T05:40:19.560Z",
+  "checkedAt": "2027-01-02T05:40:19.560Z",
   "players": [
     {
       "name": "Quietkoala5",
@@ -9,14 +9,14 @@
       "level": 11,
       "lifetime": {
         "overall": {
-          "wins": 339,
-          "kills": 4200,
+          "wins": 340,
+          "kills": 4202,
           "deaths": 980,
-          "matches": 1319,
-          "kd": 4.286,
-          "winRate": 25.701,
-          "minutesPlayed": 14988,
-          "score": 526207
+          "matches": 1320,
+          "kd": 4.288,
+          "winRate": 25.758,
+          "minutesPlayed": 15009,
+          "score": 526892
         },
         "solo": {
           "wins": 49,
@@ -39,26 +39,26 @@
           "score": 106207
         },
         "squad": {
-          "wins": 168,
-          "kills": 1025,
+          "wins": 169,
+          "kills": 1027,
           "deaths": 365,
-          "matches": 533,
-          "kd": 2.808,
-          "winRate": 31.52,
-          "minutesPlayed": 6999,
-          "score": 224263
+          "matches": 534,
+          "kd": 2.814,
+          "winRate": 31.648,
+          "minutesPlayed": 7020,
+          "score": 224948
         }
       },
       "season": {
         "overall": {
-          "wins": 13,
-          "kills": 171,
+          "wins": 14,
+          "kills": 173,
           "deaths": 50,
-          "matches": 63,
-          "kd": 3.42,
-          "winRate": 20.635,
-          "minutesPlayed": 764,
-          "score": 23728
+          "matches": 64,
+          "kd": 3.46,
+          "winRate": 21.875,
+          "minutesPlayed": 785,
+          "score": 24413
         },
         "solo": {
           "wins": 2,
@@ -81,14 +81,14 @@
           "score": 3800
         },
         "squad": {
-          "wins": 9,
-          "kills": 54,
+          "wins": 10,
+          "kills": 56,
           "deaths": 25,
-          "matches": 34,
-          "kd": 2.16,
-          "winRate": 26.471,
-          "minutesPlayed": 441,
-          "score": 12705
+          "matches": 35,
+          "kd": 2.24,
+          "winRate": 28.571,
+          "minutesPlayed": 462,
+          "score": 13390
         }
       }
     },
@@ -99,14 +99,14 @@
       "level": 1,
       "lifetime": {
         "overall": {
-          "wins": 1589,
-          "kills": 33463,
+          "wins": 1590,
+          "kills": 33468,
           "deaths": 14822,
-          "matches": 16411,
+          "matches": 16412,
           "kd": 2.258,
-          "winRate": 9.683,
-          "minutesPlayed": 168793,
-          "score": 3933835
+          "winRate": 9.688,
+          "minutesPlayed": 168811,
+          "score": 3934520
         },
         "solo": {
           "wins": 17,
@@ -129,26 +129,26 @@
           "score": 988238
         },
         "squad": {
-          "wins": 1178,
-          "kills": 17706,
+          "wins": 1179,
+          "kills": 17711,
           "deaths": 7771,
-          "matches": 8949,
-          "kd": 2.278,
-          "winRate": 13.163,
-          "minutesPlayed": 87721,
-          "score": 2267124
+          "matches": 8950,
+          "kd": 2.279,
+          "winRate": 13.173,
+          "minutesPlayed": 87739,
+          "score": 2267809
         }
       },
       "season": {
         "overall": {
-          "wins": 12,
-          "kills": 145,
+          "wins": 13,
+          "kills": 150,
           "deaths": 37,
-          "matches": 49,
-          "kd": 3.919,
-          "winRate": 24.49,
-          "minutesPlayed": 599,
-          "score": 17915
+          "matches": 50,
+          "kd": 4.054,
+          "winRate": 26,
+          "minutesPlayed": 617,
+          "score": 18600
         },
         "duo": {
           "wins": 3,
@@ -161,14 +161,14 @@
           "score": 5645
         },
         "squad": {
-          "wins": 9,
-          "kills": 85,
+          "wins": 10,
+          "kills": 90,
           "deaths": 22,
-          "matches": 31,
-          "kd": 3.864,
-          "winRate": 29.032,
-          "minutesPlayed": 415,
-          "score": 12270
+          "matches": 32,
+          "kd": 4.091,
+          "winRate": 31.25,
+          "minutesPlayed": 433,
+          "score": 12955
         }
       }
     },
@@ -179,14 +179,14 @@
       "level": 1,
       "lifetime": {
         "overall": {
-          "wins": 1644,
-          "kills": 30726,
+          "wins": 1645,
+          "kills": 30736,
           "deaths": 13998,
-          "matches": 15642,
-          "kd": 2.195,
-          "winRate": 10.51,
-          "minutesPlayed": 138150,
-          "score": 3588053
+          "matches": 15643,
+          "kd": 2.196,
+          "winRate": 10.516,
+          "minutesPlayed": 138171,
+          "score": 3588738
         },
         "solo": {
           "wins": 37,
@@ -209,26 +209,26 @@
           "score": 912654
         },
         "squad": {
-          "wins": 1098,
-          "kills": 18299,
+          "wins": 1099,
+          "kills": 18309,
           "deaths": 7313,
-          "matches": 8411,
-          "kd": 2.502,
-          "winRate": 13.054,
-          "minutesPlayed": 80798,
-          "score": 2097795
+          "matches": 8412,
+          "kd": 2.504,
+          "winRate": 13.065,
+          "minutesPlayed": 80819,
+          "score": 2098480
         }
       },
       "season": {
         "overall": {
-          "wins": 12,
-          "kills": 219,
+          "wins": 13,
+          "kills": 229,
           "deaths": 62,
-          "matches": 74,
-          "kd": 3.532,
-          "winRate": 16.216,
-          "minutesPlayed": 869,
-          "score": 25783
+          "matches": 75,
+          "kd": 3.694,
+          "winRate": 17.333,
+          "minutesPlayed": 890,
+          "score": 26468
         },
         "solo": {
           "wins": 0,
@@ -251,14 +251,14 @@
           "score": 8970
         },
         "squad": {
-          "wins": 9,
-          "kills": 132,
+          "wins": 10,
+          "kills": 142,
           "deaths": 30,
-          "matches": 39,
-          "kd": 4.4,
-          "winRate": 23.077,
-          "minutesPlayed": 509,
-          "score": 14789
+          "matches": 40,
+          "kd": 4.733,
+          "winRate": 25,
+          "minutesPlayed": 530,
+          "score": 15474
         }
       }
     },
@@ -339,14 +339,14 @@
       "level": 1,
       "lifetime": {
         "overall": {
-          "wins": 518,
-          "kills": 9823,
+          "wins": 519,
+          "kills": 9825,
           "deaths": 7184,
-          "matches": 7702,
-          "kd": 1.367,
-          "winRate": 6.726,
-          "minutesPlayed": 44936,
-          "score": 1165335
+          "matches": 7703,
+          "kd": 1.368,
+          "winRate": 6.738,
+          "minutesPlayed": 44954,
+          "score": 1166020
         },
         "solo": {
           "wins": 23,
@@ -369,26 +369,26 @@
           "score": 314846
         },
         "squad": {
-          "wins": 321,
-          "kills": 4567,
+          "wins": 322,
+          "kills": 4569,
           "deaths": 3672,
-          "matches": 3993,
+          "matches": 3994,
           "kd": 1.244,
-          "winRate": 8.039,
-          "minutesPlayed": 21750,
-          "score": 565311
+          "winRate": 8.062,
+          "minutesPlayed": 21768,
+          "score": 565996
         }
       },
       "season": {
         "overall": {
-          "wins": 7,
-          "kills": 54,
+          "wins": 8,
+          "kills": 56,
           "deaths": 29,
-          "matches": 36,
-          "kd": 1.862,
-          "winRate": 19.444,
-          "minutesPlayed": 453,
-          "score": 13446
+          "matches": 37,
+          "kd": 1.931,
+          "winRate": 21.622,
+          "minutesPlayed": 471,
+          "score": 14131
         },
         "duo": {
           "wins": 2,
@@ -401,14 +401,14 @@
           "score": 4851
         },
         "squad": {
-          "wins": 5,
-          "kills": 38,
+          "wins": 6,
+          "kills": 40,
           "deaths": 18,
-          "matches": 23,
-          "kd": 2.111,
-          "winRate": 21.739,
-          "minutesPlayed": 297,
-          "score": 8595
+          "matches": 24,
+          "kd": 2.222,
+          "winRate": 25,
+          "minutesPlayed": 315,
+          "score": 9280
         }
       }
     }
